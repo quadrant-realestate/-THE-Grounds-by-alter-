@@ -19,9 +19,9 @@ export default function Page() {
     <>
       <PageHero
         img="why-hero"
-        eyebrow="Why The Grounds"
-        title={<>A greener way to <span className="text-gold-soft">live in Dubai</span></>}
-        subtitle="Private gardens, walkable streets and parks on your doorstep — a calmer home in a master-planned Aldar community."
+        eyebrow="The vision"
+        title={<>Room to breathe <span className="text-gold-soft">in Dubai</span></>}
+        subtitle="Private gardens, walkable streets and parks on your doorstep — space to slow down in a master-planned Aldar community."
       />
       <WhySection />
       <WhyVisionSection />

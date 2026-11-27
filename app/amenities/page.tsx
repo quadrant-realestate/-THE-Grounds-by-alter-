@@ -17,7 +17,7 @@ export default function Page() {
     <>
       <PageHero
         img="amenities-hero"
-        eyebrow="Amenities"
+        eyebrow="The lifestyle"
         title={<>Resort living, <span className="text-gold-soft">every day</span></>}
         subtitle="Swimming pools, parks and trails, wellness, play and retail — all woven through the community."
       />

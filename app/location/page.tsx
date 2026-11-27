@@ -17,7 +17,7 @@ export default function Page() {
     <>
       <PageHero
         img="location-hero"
-        eyebrow="Location"
+        eyebrow="The address"
         title={<>Connected to <span className="text-gold-soft">all of Dubai</span></>}
         subtitle="Dubai Silicon Oasis — minutes from Academic City and schools, around 20 minutes from DXB."
       />
