@@ -5,7 +5,7 @@
 
 /** Public site URL (used for SEO metadata, sitemap, canonical + OG tags). */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://thegroundsbyaldar.ae"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://the-grounds-by-alter.vercel.app"
 ).replace(/\/$/, "");
 
 /** WhatsApp number in international format, DIGITS ONLY (no +, spaces or dashes). */

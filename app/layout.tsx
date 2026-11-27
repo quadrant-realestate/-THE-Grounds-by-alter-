@@ -58,20 +58,11 @@ export const metadata: Metadata = {
     title: "The Grounds by Aldar | Dubai's First Vitality Community",
     description,
     locale: "en_AE",
-    images: [
-      {
-        url: "/og.jpg",
-        width: 1200,
-        height: 630,
-        alt: "The Grounds by Aldar — aerial of the green community of townhouses and villas in Dubai Silicon Oasis",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "The Grounds by Aldar | Dubai's First Vitality Community",
     description,
-    images: ["/og.jpg"],
   },
   robots: {
     index: true,
