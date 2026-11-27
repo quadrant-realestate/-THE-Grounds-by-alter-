@@ -5,6 +5,7 @@ import { SITE, SITE_URL } from "./lib/site";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import WhatsAppButton from "./components/WhatsAppButton";
+import Analytics from "./components/Analytics";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -119,6 +120,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <WhatsAppButton />
+        <Analytics />
       </body>
     </html>
   );

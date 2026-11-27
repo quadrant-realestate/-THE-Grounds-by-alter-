@@ -26,6 +26,13 @@ export default function RegisterForm({
       if (!res.ok) throw new Error("Request failed");
       setStatus("done");
       form.reset();
+      // Fire marketing conversion events (no-ops if the pixels aren't loaded).
+      const w = window as unknown as {
+        fbq?: (...a: unknown[]) => void;
+        gtag?: (...a: unknown[]) => void;
+      };
+      w.fbq?.("track", "Lead");
+      w.gtag?.("event", "generate_lead", { form: submitLabel });
     } catch {
       setStatus("error");
     }
