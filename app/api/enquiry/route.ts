@@ -49,12 +49,18 @@ async function emailLead(lead: Lead) {
     `Time:  ${lead.receivedAt}`;
 
   try {
-    await transporter.sendMail({
+    const info = await transporter.sendMail({
       from: LEAD_EMAIL_FROM || SMTP_USER,
       to: LEAD_EMAIL_TO,
       replyTo: lead.email || undefined,
       subject,
       text,
+    });
+    console.log("[enquiry] email sent", {
+      accepted: info.accepted,
+      rejected: info.rejected,
+      messageId: info.messageId,
+      response: info.response,
     });
   } catch (err) {
     console.error("[enquiry] email delivery failed", err);
