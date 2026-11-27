@@ -7,7 +7,7 @@ import { RegisterCta } from "../components/ui";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Questions buyers ask about The Grounds by Aldar — location, developer, pricing, home types, launch date, payment plan, handover and Golden Visa eligibility.",
+    "Questions buyers ask about The Grounds — location, developer, pricing, home types, launch date, payment plan, handover and Golden Visa eligibility.",
   alternates: { canonical: "/faq" },
 };
 

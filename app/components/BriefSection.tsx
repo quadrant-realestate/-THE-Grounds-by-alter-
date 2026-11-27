@@ -1,7 +1,7 @@
 import { Eyebrow } from "./ui";
 
 const brief: [string, string][] = [
-  ["Developer", "Aldar · with Dubai Holding"],
+  ["Developer", "Dubai Holding"],
   ["Location", "Dubai Silicon Oasis"],
   ["Community", "Dubai's First Vitality Community"],
   ["Homes", "1,800 in total"],

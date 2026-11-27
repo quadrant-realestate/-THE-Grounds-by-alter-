@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { whatsappLink } from "../lib/site";
 
 type Status = "idle" | "sending" | "done" | "error";
 
@@ -44,16 +43,8 @@ export default function RegisterForm({
         <h3 className="font-display text-2xl text-ink">Thank you.</h3>
         <p className="mt-2 text-sm text-ink-soft">
           Our advisor will be in touch shortly with the masterplan and launch
-          details for The Grounds by Aldar.
+          details for The Grounds.
         </p>
-        <a
-          href={whatsappLink()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-5 inline-flex rounded-full bg-[#25D366] px-6 py-3 text-sm font-semibold text-white"
-        >
-          Message us on WhatsApp
-        </a>
       </div>
     );
   }
@@ -83,8 +74,7 @@ export default function RegisterForm({
       <label className="flex items-start gap-2.5 py-1 text-xs leading-relaxed text-ink-soft">
         <input type="checkbox" name="consent" required className="mt-0.5 accent-gold" />
         <span>
-          I agree to be contacted about this project by phone, WhatsApp and
-          email.
+          I agree to be contacted about this project by phone and email.
         </span>
       </label>
       <button
@@ -96,11 +86,7 @@ export default function RegisterForm({
       </button>
       {status === "error" && (
         <p className="text-sm text-gold-deep">
-          Something went wrong —{" "}
-          <a href={whatsappLink()} className="underline" target="_blank" rel="noopener noreferrer">
-            message us on WhatsApp
-          </a>{" "}
-          instead.
+          Something went wrong — please try again in a moment.
         </p>
       )}
     </form>

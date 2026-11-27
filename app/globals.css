@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ───────────────────────────────────────────────────────────────────────────
-   The Grounds by Aldar — editorial palette
+   The Grounds — editorial palette
    Alternating warm cream + deep forest-green sections, refined gold accent,
    classical serif display. Fixed theme (not system dark/light).
 ──────────────────────────────────────────────────────────────────────────── */
@@ -243,20 +243,6 @@ button[class*="bg-gold"]:hover {
 /* Header gains depth once the page is scrolled */
 header.scrolled {
   box-shadow: 0 8px 28px -20px rgba(19, 34, 25, 0.55);
-}
-
-/* Gentle float for the floating WhatsApp button */
-@keyframes floatY {
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-5px);
-  }
-}
-.float {
-  animation: floatY 3.6s ease-in-out infinite;
 }
 
 /* FAQ answers ease open */

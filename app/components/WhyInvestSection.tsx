@@ -1,7 +1,7 @@
 import { Eyebrow } from "./ui";
 
 const whyInvest = [
-  { t: "Government-backed developer", d: "By Aldar, in partnership with Dubai Holding — among the UAE's most trusted names in real estate." },
+  { t: "Government-backed developer", d: "By Dubai Holding — among the UAE's most trusted names in real estate." },
   { t: "A location on the rise", d: "Dubai Silicon Oasis is an established, master-planned district set to be served by the Dubai Metro Blue Line." },
   { t: "Early-launch advantage", d: "Register now for priority access and the full details ahead of the public launch in December." },
 ];

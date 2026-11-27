@@ -5,7 +5,6 @@ import "./globals.css";
 import { SITE, SITE_URL } from "./lib/site";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
-import WhatsAppButton from "./components/WhatsAppButton";
 import Analytics from "./components/Analytics";
 import ScrollReveal from "./components/ScrollReveal";
 
@@ -18,30 +17,27 @@ const display = Cormorant_Garamond({
 });
 
 const description =
-  "The Grounds by Aldar — Dubai's first vitality community in Dubai Silicon Oasis. " +
-  "A gated community of 1,800 townhouses and villas by Aldar in partnership with Dubai Holding, " +
+  "The Grounds — Dubai's first vitality community in Dubai Silicon Oasis. " +
+  "A gated community of 1,800 townhouses and villas by Dubai Holding, " +
   "designed around wellness and outdoor living, moments from the upcoming Blue Line Metro. " +
   "Register your interest ahead of the launch.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "The Grounds by Aldar | Dubai's First Vitality Community, Silicon Oasis",
-    template: "%s | The Grounds by Aldar",
+    default: "The Grounds | Dubai's First Vitality Community, Silicon Oasis",
+    template: "%s | The Grounds",
   },
   description,
   keywords: [
-    "The Grounds by Aldar",
-    "The Grounds Aldar",
-    "Aldar",
-    "Aldar Dubai Silicon Oasis",
+    "The Grounds",
+    "The Grounds Dubai Silicon Oasis",
     "Dubai Silicon Oasis",
     "townhouse",
     "villa",
     "townhouses and villas",
     "Blue Line Metro",
     "Dubai Holding",
-    "Aldar Dubai Holding partnership",
     "government developer",
     "gated community",
     "vitality community",
@@ -49,19 +45,19 @@ export const metadata: Metadata = {
     "new launch Dubai",
   ],
   applicationName: SITE.name,
-  authors: [{ name: "The Grounds by Aldar" }],
+  authors: [{ name: "The Grounds" }],
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: SITE_URL,
     siteName: SITE.name,
-    title: "The Grounds by Aldar | Dubai's First Vitality Community",
+    title: "The Grounds | Dubai's First Vitality Community",
     description,
     locale: "en_AE",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The Grounds by Aldar | Dubai's First Vitality Community",
+    title: "The Grounds | Dubai's First Vitality Community",
     description,
   },
   robots: {
@@ -92,8 +88,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       },
     },
     additionalProperty: [
-      { "@type": "PropertyValue", name: "Developer", value: "Aldar" },
-      { "@type": "PropertyValue", name: "In partnership with", value: "Dubai Holding" },
+      { "@type": "PropertyValue", name: "Developer", value: "Dubai Holding" },
       { "@type": "PropertyValue", name: "Total homes", value: "1,800" },
       {
         "@type": "PropertyValue",
@@ -119,7 +114,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
-        <WhatsAppButton />
         <ScrollReveal />
         <Analytics />
       </body>

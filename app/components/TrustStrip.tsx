@@ -9,12 +9,6 @@ export default function TrustStrip() {
         <p className="eyebrow text-[11px] text-ink-soft/80">A development by</p>
         <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-3">
           <span className="font-display text-2xl tracking-[0.12em] text-ink sm:text-3xl">
-            ALDAR
-          </span>
-          <span className="text-lg text-gold" aria-hidden>
-            ×
-          </span>
-          <span className="font-display text-2xl tracking-[0.12em] text-ink sm:text-3xl">
             {SITE.partner.toUpperCase()}
           </span>
         </div>

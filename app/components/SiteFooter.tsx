@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { CONTACT_EMAIL, SITE, whatsappLink } from "../lib/site";
+import { CONTACT_EMAIL, SITE } from "../lib/site";
 
 const YEAR = new Date().getFullYear();
 
@@ -13,11 +13,11 @@ export default function SiteFooter() {
               <span className="font-display text-3xl font-semibold text-cream">
                 The Grounds
               </span>
-              <span className="eyebrow mt-1 text-[10px] text-gold-soft">by Aldar</span>
+              <span className="eyebrow mt-1 text-[10px] text-gold-soft">by Dubai Holding</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-green-soft/80">
               {SITE.tagline} — a gated community of townhouses and villas in{" "}
-              {SITE.location}, by Aldar in partnership with {SITE.partner}.
+              {SITE.location}, by {SITE.partner}.
             </p>
           </div>
 
@@ -28,14 +28,6 @@ export default function SiteFooter() {
             >
               Register your interest
             </Link>
-            <a
-              href={whatsappLink()}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm text-green-soft transition-colors hover:text-cream"
-            >
-              Chat on WhatsApp
-            </a>
             {CONTACT_EMAIL && (
               <a href={`mailto:${CONTACT_EMAIL}`} className="text-sm text-green-soft hover:text-cream">
                 {CONTACT_EMAIL}
@@ -47,14 +39,14 @@ export default function SiteFooter() {
         <div className="mt-12 border-t border-line-dark pt-6">
           <p className="text-xs leading-relaxed text-green-soft/60">
             This website is an independent project information and
-            interest-registration page for The Grounds by Aldar. All trademarks,
+            interest-registration page for The Grounds. All trademarks,
             project names and imagery are the property of their respective
             owners. Imagery shown is for illustration only and may not depict the
             actual project. Details are indicative and subject to change by the
             developer. This is not the official developer website.
           </p>
           <p className="mt-4 text-xs text-green-soft/50">
-            © {YEAR} The Grounds by Aldar. All rights reserved.
+            © {YEAR} The Grounds. All rights reserved.
           </p>
         </div>
       </div>

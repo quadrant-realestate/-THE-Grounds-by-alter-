@@ -3,7 +3,7 @@ import { Eyebrow } from "./ui";
 const personas = [
   {
     t: "First-time buyers & professionals",
-    d: "Townhouses offer an accessible way into a master-planned Aldar community, minutes from Silicon Oasis and Academic City workplaces.",
+    d: "Townhouses offer an accessible way into a master-planned community, minutes from Silicon Oasis and Academic City workplaces.",
   },
   {
     t: "Growing families",

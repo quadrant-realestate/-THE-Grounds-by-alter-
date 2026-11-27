@@ -1,28 +1,63 @@
 import { NextResponse } from "next/server";
-import { WHATSAPP_NUMBER } from "../../lib/site";
+import nodemailer from "nodemailer";
 
 // Lead capture endpoint for the "Register your interest" form.
 //
-// Lead delivery (in order):
-//  1. WhatsApp notification to the sales number via CallMeBot — set
-//     CALLMEBOT_APIKEY (get it free: WhatsApp "I allow callmebot to send me
-//     messages to chat" to +34 644 84 72 15; it replies with your API key).
-//     Optionally override the recipient with WHATSAPP_NOTIFY_NUMBER.
-//  2. Generic JSON webhook — set ENQUIRY_WEBHOOK_URL (CRM / Zapier / Make).
-//  3. Always logged to Vercel runtime logs as a fallback so nothing is lost.
+// Lead delivery (all that are configured run; order does not matter):
+//  1. Email via SMTP — set SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS and
+//     LEAD_EMAIL_TO (comma-separated for several recipients). LEAD_EMAIL_FROM
+//     is optional and defaults to SMTP_USER. Port 465 uses TLS; 587 STARTTLS.
+//  2. Generic JSON webhook — set ENQUIRY_WEBHOOK_URL (CRM / n8n / Zapier).
+//  3. Always logged to the server runtime logs as a fallback so nothing is lost.
+//
+// Runs on the default Node.js runtime (required by nodemailer).
 
-async function notifyWhatsApp(text: string) {
-  const apikey = process.env.CALLMEBOT_APIKEY;
-  if (!apikey) return;
-  const phone = process.env.WHATSAPP_NOTIFY_NUMBER || WHATSAPP_NUMBER;
-  const url =
-    `https://api.callmebot.com/whatsapp.php?phone=${encodeURIComponent(phone)}` +
-    `&text=${encodeURIComponent(text)}&apikey=${encodeURIComponent(apikey)}`;
+type Lead = {
+  name: string;
+  phone: string;
+  email: string;
+  from: string;
+  source: string;
+  receivedAt: string;
+};
+
+async function emailLead(lead: Lead) {
+  const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_EMAIL_TO, LEAD_EMAIL_FROM } =
+    process.env;
+
+  // Skip silently if email delivery isn't configured yet.
+  if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !LEAD_EMAIL_TO) {
+    console.warn("[enquiry] SMTP not configured — email not sent");
+    return;
+  }
+
+  const port = Number(SMTP_PORT) || 587;
+  const transporter = nodemailer.createTransport({
+    host: SMTP_HOST,
+    port,
+    secure: port === 465, // true for 465, false for 587/25 (STARTTLS)
+    auth: { user: SMTP_USER, pass: SMTP_PASS },
+  });
+
+  const subject = `New lead — The Grounds${lead.from ? ` (${lead.from})` : ""}`;
+  const text =
+    `New registration from The Grounds website\n\n` +
+    `Name:  ${lead.name}\n` +
+    `Phone: ${lead.phone}\n` +
+    (lead.email ? `Email: ${lead.email}\n` : "") +
+    (lead.from ? `Form:  ${lead.from}\n` : "") +
+    `Time:  ${lead.receivedAt}`;
+
   try {
-    const res = await fetch(url, { signal: AbortSignal.timeout(10_000) });
-    if (!res.ok) console.error("[enquiry] callmebot status", res.status, await res.text());
+    await transporter.sendMail({
+      from: LEAD_EMAIL_FROM || SMTP_USER,
+      to: LEAD_EMAIL_TO,
+      replyTo: lead.email || undefined,
+      subject,
+      text,
+    });
   } catch (err) {
-    console.error("[enquiry] whatsapp notify failed", err);
+    console.error("[enquiry] email delivery failed", err);
   }
 }
 
@@ -46,29 +81,21 @@ export async function POST(request: Request) {
 
   const email = String(data.email ?? "").trim();
   const from = String(data.submitLabel ?? data.interest ?? "").trim();
-  const lead = {
+  const lead: Lead = {
     name,
     phone,
     email,
     from,
-    source: "thegroundsbyaldar.ae",
+    source: "The Grounds website",
     receivedAt: new Date().toISOString(),
   };
 
-  // Always log so leads are visible in Vercel runtime logs even if delivery fails.
+  // Always log so leads are visible in runtime logs even if delivery fails.
   console.log("[enquiry] new lead", lead);
-
-  const message =
-    `New Grounds lead\n` +
-    `Name: ${name}\n` +
-    `Phone: ${phone}\n` +
-    (email ? `Email: ${email}\n` : "") +
-    (from ? `Form: ${from}\n` : "") +
-    `Source: thegroundsbyaldar.ae`;
 
   const webhook = process.env.ENQUIRY_WEBHOOK_URL;
   await Promise.allSettled([
-    notifyWhatsApp(message),
+    emailLead(lead),
     webhook
       ? fetch(webhook, {
           method: "POST",

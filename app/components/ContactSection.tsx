@@ -1,4 +1,4 @@
-import { whatsappLink } from "../lib/site";
+import Link from "next/link";
 import { Eyebrow } from "./ui";
 
 export default function ContactSection() {
@@ -13,14 +13,12 @@ export default function ContactSection() {
           Get straight answers on pricing, payment plans and availability — no
           obligation.
         </p>
-        <a
-          href={whatsappLink()}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="mt-8 inline-flex rounded-full bg-[#25D366] px-8 py-3.5 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5"
+        <Link
+          href="/register"
+          className="mt-8 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
         >
-          Chat on WhatsApp
-        </a>
+          Register your interest
+        </Link>
       </div>
     </section>
   );

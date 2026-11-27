@@ -1,8 +1,8 @@
 import { Eyebrow } from "./ui";
 
 const faqs = [
-  { q: "Where is The Grounds located?", a: "The Grounds by Aldar is in Dubai Silicon Oasis, an established master-planned district near Dubai International Academic City, moments from the upcoming Dubai Metro Blue Line and around 20 minutes from DXB." },
-  { q: "Who is the developer?", a: "The Grounds is by Aldar, in partnership with Dubai Holding — a trusted, government-backed developer." },
+  { q: "Where is The Grounds located?", a: "The Grounds is in Dubai Silicon Oasis, an established master-planned district near Dubai International Academic City, moments from the upcoming Dubai Metro Blue Line and around 20 minutes from DXB." },
+  { q: "Who is the developer?", a: "The Grounds is by Dubai Holding — a trusted, government-backed developer." },
   { q: "What is the expected price?", a: "Prices are released at launch. Register now and our advisor will share the price list the moment it is announced." },
   { q: "What home types are available?", a: "1,800 homes in total: 3 & 4-bedroom townhouses, 4-bedroom twin villas, and 3 & 4-bedroom standalone villas." },
   { q: "When is the launch?", a: "The launch is expected in the first week of December. Register now to be notified the moment it goes live." },

@@ -6,7 +6,7 @@ const points = [
   "Private gardens and green, walkable streets",
   "Parks, trails, pools and wellness on your doorstep",
   "3 & 4-bedroom townhouses, twin and standalone villas",
-  "By Aldar with Dubai Holding — handover Q2 2030",
+  "By Dubai Holding — handover Q2 2030",
 ];
 
 // Large image + information split, giving the home page real substance.

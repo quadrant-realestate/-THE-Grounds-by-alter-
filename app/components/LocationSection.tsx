@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { whatsappLink } from "../lib/site";
+import Link from "next/link";
 import { Eyebrow } from "./ui";
 
 const location: [string, string][] = [
@@ -31,14 +31,12 @@ export default function LocationSection() {
             ))}
           </dl>
           <p className="mt-4 text-xs text-ink-soft/70">All drive times are approximate.</p>
-          <a
-            href={whatsappLink()}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="mt-8 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5"
+          <Link
+            href="/register"
+            className="mt-8 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
           >
             Book a free site visit
-          </a>
+          </Link>
         </div>
         <div className="relative h-72 w-full overflow-hidden rounded-3xl bg-cream lg:h-[28rem]">
           <Image

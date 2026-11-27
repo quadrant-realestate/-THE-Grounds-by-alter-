@@ -8,7 +8,7 @@ import { RegisterCta } from "../components/ui";
 export const metadata: Metadata = {
   title: "Amenities",
   description:
-    "Everything your family needs at The Grounds by Aldar — swimming pools, parks and trails, open green spaces, community and retail, private gardens, play and wellness.",
+    "Everything your family needs at The Grounds — swimming pools, parks and trails, open green spaces, community and retail, private gardens, play and wellness.",
   alternates: { canonical: "/amenities" },
 };
 
