@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Eyebrow, Cta } from "./ui";
 
 const amenities = [
@@ -22,8 +23,14 @@ export default function AmenitiesSection() {
         </p>
         <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3">
           {amenities.map((a) => (
-            <div key={a.t} className="lift zoom group relative overflow-hidden rounded-2xl">
-              <img src={`/img/${a.img}.jpg`} alt={a.t} className="h-44 w-full object-cover sm:h-52" />
+            <div key={a.t} className="lift zoom group relative h-44 overflow-hidden rounded-2xl bg-green-2 sm:h-52">
+              <Image
+                src={`/img/${a.img}.jpg`}
+                alt={a.t}
+                fill
+                sizes="(max-width: 640px) 50vw, 33vw"
+                className="object-cover"
+              />
               <div className="absolute inset-0 bg-gradient-to-t from-green/80 to-transparent" />
               <p className="absolute bottom-3 left-4 font-display text-lg text-cream">{a.t}</p>
             </div>

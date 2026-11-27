@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Eyebrow } from "./ui";
 
 const homes = [
@@ -18,7 +19,15 @@ export default function HomesSection() {
         <div className="mt-14 grid gap-6 md:grid-cols-3">
           {homes.map((h) => (
             <div key={h.title} className="lift zoom rounded-2xl border border-line-dark bg-green-2">
-              <img src={`/img/${h.img}.jpg`} alt={h.title} className="h-52 w-full object-cover" />
+              <div className="relative h-52 w-full bg-green-2">
+                <Image
+                  src={`/img/${h.img}.jpg`}
+                  alt={h.title}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover"
+                />
+              </div>
               <div className="p-6">
                 <span className="eyebrow text-[10px] text-gold-soft">{h.beds}</span>
                 <h3 className="mt-2 font-display text-2xl text-cream">{h.title}</h3>

@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SITE } from "../lib/site";
 import RegisterForm from "./RegisterForm";
 
@@ -14,10 +15,13 @@ export default function Hero() {
       className="relative flex min-h-[100svh] items-center overflow-hidden"
     >
       {/* Background render */}
-      <img
+      <Image
         src="/img/grounds-render.jpg"
         alt="Aerial view of The Grounds — a green community of townhouses and villas around a central park"
-        className="absolute inset-0 h-full w-full object-cover"
+        fill
+        priority
+        sizes="100vw"
+        className="object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-br from-green/95 via-green/75 to-green/45" />
 

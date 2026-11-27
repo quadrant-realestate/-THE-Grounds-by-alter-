@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import Hero from "./components/Hero";
 import { Eyebrow } from "./components/ui";
 
@@ -27,11 +28,13 @@ export default function Home() {
                 href={e.href}
                 className="lift group overflow-hidden rounded-2xl border border-line-light bg-cream-2"
               >
-                <div className="overflow-hidden">
-                  <img
+                <div className="relative h-40 w-full overflow-hidden bg-cream-2">
+                  <Image
                     src={`/img/${e.img}.jpg`}
                     alt={e.t}
-                    className="h-40 w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    fill
+                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-5">

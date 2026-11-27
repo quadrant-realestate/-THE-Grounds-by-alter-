@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { whatsappLink } from "../lib/site";
 import { Eyebrow } from "./ui";
 
@@ -39,11 +40,15 @@ export default function LocationSection() {
             Book a free site visit
           </a>
         </div>
-        <img
-          src="/img/skyline.jpg"
-          alt="Dubai skyline seen from Dubai Silicon Oasis"
-          className="h-72 w-full rounded-3xl object-cover lg:h-[28rem]"
-        />
+        <div className="relative h-72 w-full overflow-hidden rounded-3xl bg-cream lg:h-[28rem]">
+          <Image
+            src="/img/skyline.jpg"
+            alt="Dubai Marina skyline at sunset"
+            fill
+            sizes="(max-width: 1024px) 100vw, 50vw"
+            className="object-cover"
+          />
+        </div>
       </div>
     </section>
   );
