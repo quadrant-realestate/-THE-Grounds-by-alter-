@@ -7,10 +7,8 @@ type Status = "idle" | "sending" | "done" | "error";
 
 export default function RegisterForm({
   submitLabel = "Register my interest",
-  variant = "panel",
 }: {
   submitLabel?: string;
-  variant?: "panel" | "bare";
 }) {
   const [status, setStatus] = useState<Status>("idle");
 
@@ -35,9 +33,9 @@ export default function RegisterForm({
 
   if (status === "done") {
     return (
-      <div className="rounded-2xl border border-gold/30 bg-forest/30 p-7 text-center">
-        <h3 className="font-display text-2xl text-cream">Thank you.</h3>
-        <p className="mt-2 text-sm text-sage">
+      <div className="rounded-2xl border border-gold/40 bg-cream p-7 text-center">
+        <h3 className="font-display text-2xl text-ink">Thank you.</h3>
+        <p className="mt-2 text-sm text-ink-soft">
           Our advisor will be in touch shortly with the masterplan and launch
           details for The Grounds by Aldar.
         </p>
@@ -54,17 +52,10 @@ export default function RegisterForm({
   }
 
   const inputCls =
-    "w-full rounded-lg border border-line bg-canvas/70 px-4 py-3 text-cream placeholder:text-muted/70 outline-none transition-colors focus:border-gold/60";
+    "w-full rounded-lg border border-line-light bg-white px-4 py-3 text-ink placeholder:text-ink-soft/60 outline-none transition-colors focus:border-gold";
 
   return (
-    <form
-      onSubmit={onSubmit}
-      className={
-        variant === "panel"
-          ? "grid gap-3 rounded-2xl border border-line bg-canvas/70 p-6 backdrop-blur-sm sm:p-7"
-          : "grid gap-3"
-      }
-    >
+    <form onSubmit={onSubmit} className="grid gap-3">
       <input name="name" required placeholder="Full name" className={inputCls} autoComplete="name" />
       <input
         name="phone"
@@ -82,7 +73,7 @@ export default function RegisterForm({
         className={inputCls}
         autoComplete="email"
       />
-      <label className="flex items-start gap-2.5 py-1 text-xs leading-relaxed text-muted">
+      <label className="flex items-start gap-2.5 py-1 text-xs leading-relaxed text-ink-soft">
         <input type="checkbox" name="consent" required className="mt-0.5 accent-gold" />
         <span>
           I agree to be contacted about this project by phone, WhatsApp and
@@ -92,12 +83,12 @@ export default function RegisterForm({
       <button
         type="submit"
         disabled={status === "sending"}
-        className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-canvas transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+        className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 disabled:opacity-60"
       >
         {status === "sending" ? "Submitting…" : submitLabel}
       </button>
       {status === "error" && (
-        <p className="text-sm text-gold-soft">
+        <p className="text-sm text-gold-deep">
           Something went wrong —{" "}
           <a href={whatsappLink()} className="underline" target="_blank" rel="noopener noreferrer">
             message us on WhatsApp

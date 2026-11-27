@@ -9,7 +9,8 @@ export const SITE_URL = (
 ).replace(/\/$/, "");
 
 /** WhatsApp number in international format, DIGITS ONLY (no +, spaces or dashes). */
-export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "971500000000";
+/** Dedicated project line 050 919 5194 (kept separate from Quadrant). */
+export const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "971509195194";
 
 /** Enquiry email shown on the site (optional). */
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";

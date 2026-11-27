@@ -1,30 +1,36 @@
 @import "tailwindcss";
 
 /* ───────────────────────────────────────────────────────────────────────────
-   The Grounds by Aldar — design tokens
-   Dark, cinematic "vitality community" palette: forest greens, warm cream,
-   soft gold accent.
+   The Grounds by Aldar — editorial palette
+   Alternating warm cream + deep forest-green sections, refined gold accent,
+   classical serif display. Fixed theme (not system dark/light).
 ──────────────────────────────────────────────────────────────────────────── */
 @theme {
-  --color-canvas: #0a0e0c;
-  --color-canvas-2: #0d1411;
-  --color-panel: #101916;
-  --color-forest: #16271d;
-  --color-forest-2: #1f3a2a;
-  --color-line: #233029;
-  --color-sage: #9fb7a3;
-  --color-gold: #c7a86a;
-  --color-gold-soft: #e3cfa0;
-  --color-cream: #f2efe6;
-  --color-muted: #9aa69d;
+  /* Light (cream) surfaces */
+  --color-cream: #f4efe4;
+  --color-cream-2: #ece4d4;
+  --color-ink: #1b241f;
+  --color-ink-soft: #55605a;
+  --color-line-light: #ded4c1;
+
+  /* Dark (green) surfaces */
+  --color-green: #132219;
+  --color-green-2: #1a3124;
+  --color-green-soft: #ccdccf;
+  --color-line-dark: #294136;
+
+  /* Accent */
+  --color-gold: #b8965a;
+  --color-gold-deep: #96773f;
+  --color-gold-soft: #d8bd86;
 
   --font-display: var(--font-cormorant), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
 }
 
 :root {
-  --background: #0a0e0c;
-  --foreground: #f2efe6;
+  --background: #f4efe4;
+  --foreground: #1b241f;
 }
 
 html {
@@ -39,37 +45,25 @@ body {
 }
 
 ::selection {
-  background: #c7a86a;
-  color: #0a0e0c;
+  background: #b8965a;
+  color: #f4efe4;
 }
 
-/* Thin, elegant rule used under section eyebrows */
 .eyebrow {
-  letter-spacing: 0.28em;
+  letter-spacing: 0.26em;
   text-transform: uppercase;
 }
 
-/* Hero backdrop: layered greens + a warm light break, suggesting a forest
-   clearing at golden hour. Pure CSS so it loads instantly (swap for a real
-   render by dropping an <img> / background-image later). */
-.hero-bg {
-  background:
-    radial-gradient(120% 90% at 50% -10%, rgba(199, 168, 106, 0.18) 0%, rgba(199, 168, 106, 0) 45%),
-    radial-gradient(90% 70% at 80% 10%, rgba(31, 58, 42, 0.55) 0%, rgba(31, 58, 42, 0) 60%),
-    radial-gradient(100% 80% at 10% 100%, rgba(22, 39, 29, 0.9) 0%, rgba(10, 14, 12, 0) 60%),
-    linear-gradient(180deg, #0c1310 0%, #0a0e0c 55%, #0a0e0c 100%);
-}
-
-/* Faint topographic contour texture for an "outdoor / landscape" feel */
+/* Subtle topographic texture for green sections */
 .contours {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%239fb7a3' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M-50 120 C150 60 300 180 500 120 S800 40 960 120'/%3E%3Cpath d='M-50 200 C150 140 300 260 500 200 S800 120 960 200'/%3E%3Cpath d='M-50 280 C150 220 300 340 500 280 S800 200 960 280'/%3E%3Cpath d='M-50 360 C150 300 300 420 500 360 S800 280 960 360'/%3E%3Cpath d='M-50 440 C150 380 300 500 500 440 S800 360 960 440'/%3E%3Cpath d='M-50 520 C150 460 300 580 500 520 S800 440 960 520'/%3E%3C/g%3E%3C/svg%3E");
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='600' viewBox='0 0 900 600'%3E%3Cg fill='none' stroke='%23cccccc' stroke-opacity='0.05' stroke-width='1'%3E%3Cpath d='M-50 120 C150 60 300 180 500 120 S800 40 960 120'/%3E%3Cpath d='M-50 200 C150 140 300 260 500 200 S800 120 960 200'/%3E%3Cpath d='M-50 280 C150 220 300 340 500 280 S800 200 960 280'/%3E%3Cpath d='M-50 360 C150 300 300 420 500 360 S800 280 960 360'/%3E%3Cpath d='M-50 440 C150 380 300 500 500 440 S800 360 960 440'/%3E%3C/g%3E%3C/svg%3E");
   background-size: 900px 600px;
 }
 
 @keyframes rise {
   from {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(16px);
   }
   to {
     opacity: 1;
