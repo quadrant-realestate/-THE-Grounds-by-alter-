@@ -22,7 +22,7 @@ export default function AmenitiesSection() {
         </p>
         <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3">
           {amenities.map((a) => (
-            <div key={a.t} className="group relative overflow-hidden rounded-2xl">
+            <div key={a.t} className="lift zoom group relative overflow-hidden rounded-2xl">
               <img src={`/img/${a.img}.jpg`} alt={a.t} className="h-44 w-full object-cover sm:h-52" />
               <div className="absolute inset-0 bg-gradient-to-t from-green/80 to-transparent" />
               <p className="absolute bottom-3 left-4 font-display text-lg text-cream">{a.t}</p>

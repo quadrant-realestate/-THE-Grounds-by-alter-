@@ -19,7 +19,7 @@ export default function LifestyleSection() {
         </h2>
         <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {living.map((l) => (
-            <div key={l.t} className="rounded-2xl border border-line-light bg-cream p-7">
+            <div key={l.t} className="lift rounded-2xl border border-line-light bg-cream p-7">
               <h3 className="font-display text-xl text-ink">{l.t}</h3>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{l.d}</p>
             </div>

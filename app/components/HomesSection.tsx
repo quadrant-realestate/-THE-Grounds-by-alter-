@@ -17,7 +17,7 @@ export default function HomesSection() {
         </h2>
         <div className="mt-14 grid gap-6 md:grid-cols-3">
           {homes.map((h) => (
-            <div key={h.title} className="overflow-hidden rounded-2xl border border-line-dark bg-green-2">
+            <div key={h.title} className="lift zoom rounded-2xl border border-line-dark bg-green-2">
               <img src={`/img/${h.img}.jpg`} alt={h.title} className="h-52 w-full object-cover" />
               <div className="p-6">
                 <span className="eyebrow text-[10px] text-gold-soft">{h.beds}</span>

@@ -17,7 +17,7 @@ export default function WhySection() {
         </h2>
         <div className="mt-14 grid gap-6 text-left sm:grid-cols-2 lg:grid-cols-4">
           {why.map((w) => (
-            <div key={w.t} className="rounded-2xl border border-line-light bg-cream-2 p-7">
+            <div key={w.t} className="lift rounded-2xl border border-line-light bg-cream-2 p-7">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gold/15">
                 <span className="h-2 w-2 rounded-full bg-gold" />
               </span>

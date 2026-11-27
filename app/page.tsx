@@ -25,7 +25,7 @@ export default function Home() {
               <Link
                 key={e.href}
                 href={e.href}
-                className="group overflow-hidden rounded-2xl border border-line-light bg-cream-2 transition-shadow hover:shadow-lg hover:shadow-green/10"
+                className="lift group overflow-hidden rounded-2xl border border-line-light bg-cream-2"
               >
                 <div className="overflow-hidden">
                   <img
