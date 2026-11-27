@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import WhySection from "../components/WhySection";
+import WhyInvestSection from "../components/WhyInvestSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
@@ -13,6 +14,7 @@ export default function Page() {
   return (
     <>
       <WhySection />
+      <WhyInvestSection />
       <RegisterCta />
     </>
   );

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import AmenitiesSection from "../components/AmenitiesSection";
+import LifestyleSection from "../components/LifestyleSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
@@ -13,6 +14,7 @@ export default function Page() {
   return (
     <>
       <AmenitiesSection />
+      <LifestyleSection />
       <RegisterCta />
     </>
   );
