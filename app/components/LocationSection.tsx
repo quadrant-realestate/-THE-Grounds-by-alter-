@@ -43,7 +43,7 @@ export default function LocationSection() {
         <div className="relative h-72 w-full overflow-hidden rounded-3xl bg-cream lg:h-[28rem]">
           <Image
             src="/img/skyline.jpg"
-            alt="Dubai Marina skyline at sunset"
+            alt="The Dubai skyline at sunset, a short drive from The Grounds"
             fill
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="object-cover"
