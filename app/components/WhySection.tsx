@@ -15,7 +15,7 @@ export default function WhySection() {
         <h2 className="mx-auto mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
           A calmer, greener way to live in Dubai
         </h2>
-        <div className="mt-14 grid gap-6 text-left sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-6 text-left sm:grid-cols-2 lg:grid-cols-4">
           {why.map((w) => (
             <div key={w.t} className="lift rounded-2xl border border-line-light bg-cream-2 p-7">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gold/15">

@@ -27,7 +27,7 @@ export default function BuyerPersonasSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
           A community for every stage
         </h2>
-        <div className="mt-14 grid gap-6 sm:grid-cols-2">
+        <div data-rvl className="mt-14 grid gap-6 sm:grid-cols-2">
           {personas.map((p) => (
             <div
               key={p.t}

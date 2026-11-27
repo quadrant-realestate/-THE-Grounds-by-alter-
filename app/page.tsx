@@ -24,7 +24,7 @@ export default function Home() {
           <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
             Discover The Grounds
           </h2>
-          <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div data-rvl className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {explore.map((e) => (
               <Link
                 key={e.href}

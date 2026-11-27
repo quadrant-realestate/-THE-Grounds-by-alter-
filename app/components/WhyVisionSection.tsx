@@ -33,7 +33,7 @@ export default function WhyVisionSection() {
           Oasis, it brings nature, movement and community together — a calmer
           way to live, moments from the city.
         </p>
-        <div className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map((p) => (
             <div
               key={p.t}

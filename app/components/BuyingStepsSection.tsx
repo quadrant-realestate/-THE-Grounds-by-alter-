@@ -15,7 +15,7 @@ export default function BuyingStepsSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
           Buying off-plan at The Grounds
         </h2>
-        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {buying.map((s) => (
             <div key={s.n}>
               <div className="font-display text-4xl text-gold">{s.n}</div>

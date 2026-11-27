@@ -78,7 +78,7 @@ body {
 }
 
 /* ── Scroll reveal with staggered cascade (JS adds .reveal-on + .in) ─────── */
-html.reveal-on main section:not(#top) > div > * {
+html.reveal-on main section:not(#top) > div > *:not([data-rvl]) {
   opacity: 0;
   transform: translateY(24px);
   transition:
@@ -104,6 +104,41 @@ html.reveal-on main section:not(#top) > div.in > *:nth-child(5) {
 }
 html.reveal-on main section:not(#top) > div.in > *:nth-child(n + 6) {
   transition-delay: 0.45s;
+}
+
+/* Card-level cascade inside revealed grids (marked data-rvl) */
+html.reveal-on main section:not(#top) [data-rvl] > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > * {
+  opacity: 1;
+  transform: none;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(2) {
+  transition-delay: 0.07s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(3) {
+  transition-delay: 0.14s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(4) {
+  transition-delay: 0.21s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(5) {
+  transition-delay: 0.28s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(6) {
+  transition-delay: 0.35s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(7) {
+  transition-delay: 0.42s;
+}
+html.reveal-on main section:not(#top) > div.in [data-rvl] > *:nth-child(n + 8) {
+  transition-delay: 0.49s;
 }
 
 /* Hero Ken Burns drift */
@@ -246,7 +281,8 @@ details[open] > p {
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
-  html.reveal-on main section:not(#top) > div > * {
+  html.reveal-on main section:not(#top) > div > *,
+  html.reveal-on main section:not(#top) [data-rvl] > * {
     opacity: 1 !important;
     transform: none !important;
   }

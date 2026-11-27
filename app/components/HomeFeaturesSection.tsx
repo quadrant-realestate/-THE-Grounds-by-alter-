@@ -35,7 +35,7 @@ export default function HomeFeaturesSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           Designed around space, light and family
         </h2>
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div data-rvl className="mt-14 grid gap-6 md:grid-cols-3">
           {types.map((t) => (
             <div
               key={t.t}
@@ -49,7 +49,7 @@ export default function HomeFeaturesSection() {
             </div>
           ))}
         </div>
-        <ul className="mt-10 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul data-rvl className="mt-10 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
           {features.map((f) => (
             <li
               key={f}

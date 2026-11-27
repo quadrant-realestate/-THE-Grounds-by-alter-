@@ -23,7 +23,7 @@ export default function MasterPlanSection() {
           with the planned Dubai Metro Blue Line linking the community to the
           wider city.
         </p>
-        <div className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line-light bg-line-light sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line-light bg-line-light sm:grid-cols-2 lg:grid-cols-4">
           {highlights.map((h) => (
             <div key={h.k} className="bg-cream px-6 py-8">
               <p className="font-display text-3xl text-gold-deep">{h.k}</p>

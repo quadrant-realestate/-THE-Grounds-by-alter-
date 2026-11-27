@@ -14,7 +14,7 @@ export default function ConnectivitySection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           Easy to reach, easy to leave
         </h2>
-        <div className="mt-14 grid gap-10 md:grid-cols-3">
+        <div data-rvl className="mt-14 grid gap-10 md:grid-cols-3">
           {connect.map((c) => (
             <div key={c.t}>
               <h3 className="font-display text-2xl text-gold-soft">{c.t}</h3>

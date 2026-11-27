@@ -47,7 +47,7 @@ export default function AmenitiesDetailSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           A full life, close to home
         </h2>
-        <div className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {groups.map((g) => (
             <div key={g.t}>
               <h3 className="font-display text-xl text-gold-soft">{g.t}</h3>

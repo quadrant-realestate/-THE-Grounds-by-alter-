@@ -16,7 +16,7 @@ export default function HomesSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           Choose your home
         </h2>
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div data-rvl className="mt-14 grid gap-6 md:grid-cols-3">
           {homes.map((h) => (
             <div key={h.title} className="lift zoom rounded-2xl border border-line-dark bg-green-2">
               <div className="relative h-52 w-full bg-green-2">

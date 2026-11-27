@@ -21,7 +21,7 @@ export default function AmenitiesSection() {
         <p className="mt-4 max-w-xl text-ink-soft">
           Landscaped, walkable and built around an active, outdoor lifestyle.
         </p>
-        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3">
+        <div data-rvl className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-3">
           {amenities.map((a) => (
             <div key={a.t} className="lift zoom group relative h-44 overflow-hidden rounded-2xl bg-green-2 sm:h-52">
               <Image

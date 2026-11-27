@@ -23,7 +23,7 @@ export default function AboutAldarSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           Built by Aldar, with Dubai Holding
         </h2>
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
+        <div data-rvl className="mt-14 grid gap-6 md:grid-cols-3">
           {points.map((p) => (
             <div
               key={p.t}

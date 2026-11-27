@@ -14,7 +14,7 @@ export default function WhyInvestSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
           Why buyers are registering for The Grounds
         </h2>
-        <div className="mt-14 grid gap-10 md:grid-cols-3">
+        <div data-rvl className="mt-14 grid gap-10 md:grid-cols-3">
           {whyInvest.map((w) => (
             <div key={w.t}>
               <h3 className="font-display text-2xl text-gold-deep">{w.t}</h3>
