@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Hero from "./components/Hero";
+import TrustStrip from "./components/TrustStrip";
 import StatementBand from "./components/StatementBand";
 import HomeFeature from "./components/HomeFeature";
 import HomeGallery from "./components/HomeGallery";
@@ -17,6 +18,7 @@ export default function Home() {
   return (
     <>
       <Hero />
+      <TrustStrip />
 
       <section className="bg-cream">
         <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">

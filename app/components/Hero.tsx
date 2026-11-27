@@ -42,9 +42,12 @@ export default function Hero() {
 
           <dl className="rise mt-9 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-cream/20 bg-cream/10 text-center [animation-delay:320ms]">
             {stats.map(([k, v]) => (
-              <div key={k} className="bg-green/30 px-3 py-4 backdrop-blur-sm">
+              <div
+                key={k}
+                className="bg-green/30 px-2 py-3.5 backdrop-blur-sm sm:px-3 sm:py-4"
+              >
                 <dt className="eyebrow text-[9px] text-gold-soft">{k}</dt>
-                <dd className="mt-1.5 font-display text-base leading-tight text-cream sm:text-lg">
+                <dd className="mt-1.5 font-display text-sm leading-tight text-cream sm:text-lg">
                   {v}
                 </dd>
               </div>
