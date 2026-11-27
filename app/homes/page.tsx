@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import MasterPlanSection from "../components/MasterPlanSection";
 import HomesSection from "../components/HomesSection";
 import HomeFeaturesSection from "../components/HomeFeaturesSection";
 import BriefSection from "../components/BriefSection";
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <MasterPlanSection />
       <HomesSection />
       <BriefSection />
       <HomeFeaturesSection />
