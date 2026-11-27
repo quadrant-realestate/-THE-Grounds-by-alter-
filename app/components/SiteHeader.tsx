@@ -36,7 +36,7 @@ export default function SiteHeader() {
           rel="noopener noreferrer"
           className="rounded-full border border-gold/50 bg-gold/10 px-4 py-2 text-xs font-medium text-gold transition-colors hover:bg-gold hover:text-canvas sm:text-sm"
         >
-          Enquire
+          Enquire now
         </a>
       </div>
     </header>
