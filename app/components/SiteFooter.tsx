@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { CONTACT_EMAIL, SITE, whatsappLink } from "../lib/site";
 
 const YEAR = new Date().getFullYear();
@@ -21,12 +22,12 @@ export default function SiteFooter() {
           </div>
 
           <div className="flex flex-col items-start gap-3">
-            <a
-              href="#register"
+            <Link
+              href="/register"
               className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-cream transition-colors hover:bg-gold-deep"
             >
               Register your interest
-            </a>
+            </Link>
             <a
               href={whatsappLink()}
               target="_blank"
