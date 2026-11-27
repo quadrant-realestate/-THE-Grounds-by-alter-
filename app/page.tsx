@@ -1,6 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import Hero from "./components/Hero";
+import StatementBand from "./components/StatementBand";
+import HomeFeature from "./components/HomeFeature";
+import HomeGallery from "./components/HomeGallery";
 import { Eyebrow } from "./components/ui";
 
 const explore = [
@@ -28,7 +31,7 @@ export default function Home() {
                 href={e.href}
                 className="lift group overflow-hidden rounded-2xl border border-line-light bg-cream-2"
               >
-                <div className="relative h-40 w-full overflow-hidden bg-cream-2">
+                <div className="relative h-52 w-full overflow-hidden bg-cream-2 sm:h-56">
                   <Image
                     src={`/img/${e.img}.jpg`}
                     alt={e.t}
@@ -63,6 +66,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <StatementBand />
+      <HomeFeature />
+      <HomeGallery />
     </>
   );
 }
