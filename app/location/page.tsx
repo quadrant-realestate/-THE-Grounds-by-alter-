@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import LocationSection from "../components/LocationSection";
 import ConnectivitySection from "../components/ConnectivitySection";
+import NeighbourhoodSection from "../components/NeighbourhoodSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
@@ -15,6 +16,7 @@ export default function Page() {
     <>
       <LocationSection />
       <ConnectivitySection />
+      <NeighbourhoodSection />
       <RegisterCta />
     </>
   );

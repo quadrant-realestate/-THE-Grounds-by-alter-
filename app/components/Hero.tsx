@@ -21,7 +21,7 @@ export default function Hero() {
         fill
         priority
         sizes="100vw"
-        className="object-cover"
+        className="kenburns object-cover"
       />
       <div className="absolute inset-0 bg-gradient-to-br from-green/95 via-green/75 to-green/45" />
 
@@ -31,16 +31,16 @@ export default function Hero() {
           <p className="eyebrow rise text-[11px] text-gold-soft sm:text-xs">
             New Launch · {SITE.location}
           </p>
-          <h1 className="rise mt-4 max-w-xl font-display text-[2.6rem] font-semibold leading-[1.03] text-cream sm:text-6xl">
+          <h1 className="rise mt-4 max-w-xl font-display text-[2.6rem] font-semibold leading-[1.03] text-cream [animation-delay:120ms] sm:text-6xl">
             Townhouses &amp; villas <span className="text-gold-soft">surrounded by green</span>
           </h1>
-          <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft">
+          <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft [animation-delay:220ms]">
             Aldar&apos;s newest Dubai community, in partnership with {SITE.partner}.
             Private gardens, parks and walking trails in Dubai Silicon Oasis —
             around 20 minutes from DXB.
           </p>
 
-          <dl className="rise mt-9 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-cream/20 bg-cream/10 text-center">
+          <dl className="rise mt-9 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-cream/20 bg-cream/10 text-center [animation-delay:320ms]">
             {stats.map(([k, v]) => (
               <div key={k} className="bg-green/30 px-3 py-4 backdrop-blur-sm">
                 <dt className="eyebrow text-[9px] text-gold-soft">{k}</dt>
@@ -51,7 +51,7 @@ export default function Hero() {
             ))}
           </dl>
 
-          <p className="rise mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-green-soft/90">
+          <p className="rise mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-green-soft/90 [animation-delay:400ms]">
             <span>1,800 homes</span>
             <span aria-hidden>·</span>
             <span>Aldar × {SITE.partner}</span>
@@ -61,7 +61,7 @@ export default function Hero() {
         </div>
 
         {/* Right — lead capture */}
-        <div className="rise rounded-3xl border border-cream/25 bg-cream p-6 shadow-2xl shadow-green/40 sm:p-7">
+        <div className="rise rounded-3xl border border-cream/25 bg-cream p-6 shadow-2xl shadow-green/40 [animation-delay:240ms] sm:p-7">
           <h2 className="font-display text-2xl text-ink">Get the price list first</h2>
           <p className="mt-1.5 text-sm text-ink-soft">
             Register now for early access to launch prices and the masterplan.
@@ -70,6 +70,22 @@ export default function Hero() {
             <RegisterForm submitLabel="Pre-register now" />
           </div>
         </div>
+      </div>
+
+      {/* Scroll-down cue */}
+      <div className="pointer-events-none absolute inset-x-0 bottom-6 z-10 hidden justify-center sm:flex">
+        <svg
+          className="scroll-cue h-6 w-6 text-cream/70"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="1.6"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M7 10l5 5 5-5" />
+        </svg>
       </div>
     </section>
   );

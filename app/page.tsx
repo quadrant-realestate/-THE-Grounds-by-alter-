@@ -41,7 +41,13 @@ export default function Home() {
                   <h3 className="font-display text-xl text-ink">{e.t}</h3>
                   <p className="mt-1.5 text-sm leading-relaxed text-ink-soft">{e.d}</p>
                   <span className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-gold-deep">
-                    Explore <span aria-hidden>→</span>
+                    Explore{" "}
+                    <span
+                      aria-hidden
+                      className="inline-block transition-transform duration-300 group-hover:translate-x-1"
+                    >
+                      →
+                    </span>
                   </span>
                 </div>
               </Link>

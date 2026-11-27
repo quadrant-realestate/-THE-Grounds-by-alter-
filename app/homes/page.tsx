@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import HomesSection from "../components/HomesSection";
+import HomeFeaturesSection from "../components/HomeFeaturesSection";
 import BriefSection from "../components/BriefSection";
 import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
@@ -16,6 +17,7 @@ export default function Page() {
     <>
       <HomesSection />
       <BriefSection />
+      <HomeFeaturesSection />
       <BuyingStepsSection />
       <RegisterCta />
     </>

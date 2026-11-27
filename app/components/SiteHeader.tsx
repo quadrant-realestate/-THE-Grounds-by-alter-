@@ -75,7 +75,7 @@ export default function SiteHeader() {
 
       {/* Mobile dropdown */}
       {open && (
-        <nav className="border-t border-line-light/70 bg-cream/95 backdrop-blur-md md:hidden">
+        <nav className="menu-in border-t border-line-light/70 bg-cream/95 backdrop-blur-md md:hidden">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             {nav.map((n) => (
               <Link
