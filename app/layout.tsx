@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Cormorant_Garamond, Inter } from "next/font/google";
+import { Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
 import { SITE, SITE_URL } from "./lib/site";
 import SiteHeader from "./components/SiteHeader";
@@ -11,14 +11,9 @@ import ScrollReveal from "./components/ScrollReveal";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  // Headings only use 500 (default) and 600 (font-semibold); 700 is unused.
+  weight: ["500", "600"],
   variable: "--font-cormorant",
-  display: "swap",
-});
-
-const sans = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
   display: "swap",
 });
 
@@ -111,7 +106,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${display.variable} ${sans.variable} h-full antialiased`}
+      className={`${display.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink">
         <Script id="reveal-init" strategy="beforeInteractive">
