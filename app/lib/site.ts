@@ -5,7 +5,7 @@
 
 /** Public site URL (used for SEO metadata, sitemap, canonical + OG tags). */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://the-grounds-by-alter.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://the-grounds-dubai.vercel.app"
 ).replace(/\/$/, "");
 
 /** Enquiry email shown on the site (optional). */
