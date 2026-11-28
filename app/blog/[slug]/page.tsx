@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import PageHero from "../../components/PageHero";
 import { Eyebrow, RegisterCta } from "../../components/ui";
 import { POSTS, formatDate, getPost } from "../../lib/blog";
-import { SITE, SITE_URL } from "../../lib/site";
+import { BLOGS_LIVE, SITE, SITE_URL } from "../../lib/site";
 
 export function generateStaticParams() {
   return POSTS.map((p) => ({ slug: p.slug }));
@@ -16,7 +16,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const post = getPost((await params).slug);
-  if (!post) return {};
+  if (!BLOGS_LIVE || !post) return {};
   return {
     title: post.title,
     description: post.metaDescription,
@@ -33,7 +33,7 @@ export async function generateMetadata({
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const post = getPost((await params).slug);
-  if (!post) notFound();
+  if (!BLOGS_LIVE || !post) notFound();
 
   const url = `${SITE_URL}/blog/${post.slug}`;
   const schema = [

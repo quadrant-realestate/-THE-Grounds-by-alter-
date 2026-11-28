@@ -7,6 +7,7 @@ import HomeFeature from "./components/HomeFeature";
 import HomeGallery from "./components/HomeGallery";
 import { Eyebrow } from "./components/ui";
 import { POSTS } from "./lib/blog";
+import { BLOGS_LIVE } from "./lib/site";
 
 const explore = [
   { href: "/why", img: "garden", t: "Why The Grounds", d: "A calmer, greener way to live in Dubai." },
@@ -70,6 +71,7 @@ export default function Home() {
         </div>
       </section>
 
+      {BLOGS_LIVE && (
       <section className="bg-cream-2">
         <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
           <Eyebrow>Blogs</Eyebrow>
@@ -92,6 +94,7 @@ export default function Home() {
           </p>
         </div>
       </section>
+      )}
 
       <StatementBand />
       <HomeFeature />

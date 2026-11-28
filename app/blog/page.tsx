@@ -4,7 +4,8 @@ import Image from "next/image";
 import PageHero from "../components/PageHero";
 import { Eyebrow, RegisterCta } from "../components/ui";
 import { POSTS, formatDate } from "../lib/blog";
-import { SITE, SITE_URL } from "../lib/site";
+import { notFound } from "next/navigation";
+import { BLOGS_LIVE, SITE, SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = {
   title: "Blogs: Guides to Living and Buying at The Grounds",
@@ -27,6 +28,7 @@ const blogSchema = {
 };
 
 export default function Page() {
+  if (!BLOGS_LIVE) notFound();
   return (
     <>
       <script

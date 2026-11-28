@@ -2,15 +2,16 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { BLOGS_LIVE } from "../lib/site";
 
 const nav = [
   { href: "/why", label: "Why" },
   { href: "/homes", label: "Homes" },
   { href: "/amenities", label: "Amenities" },
   { href: "/location", label: "Location" },
-  { href: "/blog", label: "Blogs" },
+  ...(BLOGS_LIVE ? [{ href: "/blog", label: "Blogs" }] : []),
   { href: "/faq", label: "FAQ" },
-] as const;
+];
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
