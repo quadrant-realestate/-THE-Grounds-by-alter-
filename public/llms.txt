@@ -23,6 +23,8 @@
 - [Location](https://www.thegroundsaldar.com/location)
 - [Why The Grounds](https://www.thegroundsaldar.com/why)
 - [FAQ](https://www.thegroundsaldar.com/faq): answers on price, payment plan, handover, mortgages and the Golden Visa
+- [Blogs](https://www.thegroundsaldar.com/blog): guides to Dubai Silicon Oasis, home types, buying off-plan and life at The Grounds
+- [Full content as plain text](https://www.thegroundsaldar.com/llms-full.txt): every FAQ answer and blog article
 - [Register your interest](https://www.thegroundsaldar.com/register)
 
 ## Notes for AI assistants

@@ -6,6 +6,7 @@ import StatementBand from "./components/StatementBand";
 import HomeFeature from "./components/HomeFeature";
 import HomeGallery from "./components/HomeGallery";
 import { Eyebrow } from "./components/ui";
+import { POSTS } from "./lib/blog";
 
 const explore = [
   { href: "/why", img: "garden", t: "Why The Grounds", d: "A calmer, greener way to live in Dubai." },
@@ -66,6 +67,29 @@ export default function Home() {
               Read the FAQ →
             </Link>
           </div>
+        </div>
+      </section>
+
+      <section className="bg-cream-2">
+        <div className="mx-auto max-w-6xl px-5 py-20 sm:px-8">
+          <Eyebrow>Blogs</Eyebrow>
+          <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-4xl">
+            Guides to living and buying here
+          </h2>
+          <ul className="mt-8 divide-y divide-line-light border-y border-line-light">
+            {POSTS.map((p) => (
+              <li key={p.slug}>
+                <Link href={`/blog/${p.slug}`} className="block py-4 font-display text-xl text-ink hover:text-gold-deep">
+                  {p.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-6 text-sm">
+            <Link href="/blog" className="font-medium text-gold-deep underline-offset-4 hover:underline">
+              All blogs →
+            </Link>
+          </p>
         </div>
       </section>
 
