@@ -6,9 +6,9 @@ import LifestyleSection from "../components/LifestyleSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
-  title: "Amenities",
+  title: "Amenities: Pools, Parks, Trails & Wellness",
   description:
-    "Everything your family needs at The Grounds — swimming pools, parks and trails, open green spaces, community and retail, private gardens, play and wellness.",
+    "Community amenities at The Grounds, Dubai Silicon Oasis: swimming pools, parks and walking trails, wellness spaces, play areas, retail and private gardens.",
   alternates: { canonical: "/amenities" },
 };
 

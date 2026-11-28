@@ -35,7 +35,14 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 border-t border-line-dark pt-6">
+        <nav aria-label="Explore" className="mt-12 flex flex-wrap gap-x-6 gap-y-2 text-sm text-green-soft/80">
+          <Link href="/villas-dubai-silicon-oasis" className="hover:text-cream">Villas in Dubai Silicon Oasis</Link>
+          <Link href="/townhouses-dubai-silicon-oasis" className="hover:text-cream">Townhouses in Dubai Silicon Oasis</Link>
+          <Link href="/off-plan-near-dubai-academic-city" className="hover:text-cream">Off-plan near Academic City</Link>
+          <Link href="/faq" className="hover:text-cream">FAQ</Link>
+        </nav>
+
+        <div className="mt-8 border-t border-line-dark pt-6">
           <p className="text-xs leading-relaxed text-green-soft/60">
             This website is an independent project information and
             interest-registration page for The Grounds. All trademarks,

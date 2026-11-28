@@ -1,0 +1,145 @@
+// Search landing pages. Facts here must match the rest of the site (see lib/faqs.ts).
+export type Landing = {
+  path: string;
+  hero: string;
+  metaTitle: string;
+  metaDescription: string;
+  eyebrow: string;
+  h1: string;
+  subtitle: string;
+  intro: string[];
+  facts: [string, string][];
+  highlights: { t: string; d: string }[];
+  faqs: { q: string; a: string }[];
+};
+
+export const LANDINGS: Landing[] = [
+  {
+    path: "/villas-dubai-silicon-oasis",
+    hero: "villa",
+    metaTitle: "Villas in Dubai Silicon Oasis",
+    metaDescription:
+      "Twin villas and standalone villas in Dubai Silicon Oasis at The Grounds: 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. Handover Q2 2030.",
+    eyebrow: "Villas",
+    h1: "Villas in Dubai Silicon Oasis",
+    subtitle: "4-bedroom twin villas and 3 & 4-bedroom standalone villas, each with a private garden.",
+    intro: [
+      "The Grounds is a gated community of 1,800 townhouses and villas in Dubai Silicon Oasis, an established master-planned district in Dubai. The villa collection includes 4-bedroom twin villas and 3 and 4-bedroom standalone villas.",
+      "Every villa comes with a private garden, set around parks and walking trails. Register your interest to receive the brochure, floor plans and price list first.",
+    ],
+    facts: [
+      ["Villa types", "4-bedroom twin villas; 3 & 4-bedroom standalone villas"],
+      ["Community", "1,800 homes in a gated, green master plan"],
+      ["Location", "Dubai Silicon Oasis, Dubai"],
+      ["Handover", "Expected Q2 2030"],
+      ["Launch", "Expected first week of December"],
+      ["Prices", "Announced at launch"],
+    ],
+    highlights: [
+      { t: "Private gardens", d: "Each villa has its own garden, with parks and walking trails across the community." },
+      { t: "Established district", d: "Dubai Silicon Oasis sits near Dubai International Academic City and Dubai Outlet Mall." },
+      { t: "Close to schools and healthcare", d: "GEMS Wellington Academy and Fakeeh University Hospital are within roughly 5 to 7 minutes." },
+      { t: "Connected", d: "Around 20 minutes from DXB, and on the route of the planned Dubai Metro Blue Line." },
+    ],
+    faqs: [
+      {
+        q: "Are there villas in Dubai Silicon Oasis at The Grounds?",
+        a: "Yes. The Grounds offers 4-bedroom twin villas and 3 and 4-bedroom standalone villas in Dubai Silicon Oasis, as part of a community of 1,800 homes.",
+      },
+      {
+        q: "Do the villas have private gardens?",
+        a: "Yes. Every home at The Grounds comes with a private garden.",
+      },
+      {
+        q: "When will the villas be handed over?",
+        a: "Handover is expected in Q2 2030. The payment plan is released at launch.",
+      },
+    ],
+  },
+  {
+    path: "/townhouses-dubai-silicon-oasis",
+    hero: "townhouse",
+    metaTitle: "Townhouses in Dubai Silicon Oasis",
+    metaDescription:
+      "3 & 4-bedroom townhouses in Dubai Silicon Oasis at The Grounds, a gated community with private gardens, parks and trails. Handover Q2 2030. Register for priority access.",
+    eyebrow: "Townhouses",
+    h1: "Townhouses in Dubai Silicon Oasis",
+    subtitle: "3 & 4-bedroom townhouses with private gardens, on green, walkable streets.",
+    intro: [
+      "The Grounds offers 3 and 4-bedroom townhouses in Dubai Silicon Oasis, part of a gated community of 1,800 homes designed around parks, walking trails and outdoor living.",
+      "Each townhouse comes with a private garden. Register your interest to be first to receive the price list, floor plans and payment plan when they are released at launch.",
+    ],
+    facts: [
+      ["Townhouse types", "3 & 4-bedroom townhouses"],
+      ["Community", "1,800 homes in a gated, green master plan"],
+      ["Location", "Dubai Silicon Oasis, Dubai"],
+      ["Handover", "Expected Q2 2030"],
+      ["Launch", "Expected first week of December"],
+      ["Prices", "Announced at launch"],
+    ],
+    highlights: [
+      { t: "Private gardens", d: "A garden of your own, with shared parks and trails just outside." },
+      { t: "Walkable community", d: "Green, walkable streets and open spaces run through the master plan." },
+      { t: "Near education and retail", d: "Dubai International Academic City is about 5 minutes away and Dubai Outlet Mall about 15." },
+      { t: "Connected", d: "Around 20 minutes from DXB, and on the route of the planned Dubai Metro Blue Line." },
+    ],
+    faqs: [
+      {
+        q: "What townhouses are available at The Grounds?",
+        a: "The Grounds offers 3 and 4-bedroom townhouses in Dubai Silicon Oasis, within a community of 1,800 homes.",
+      },
+      {
+        q: "How much do the townhouses cost?",
+        a: "Prices are released at launch. Register your interest and our advisor will share the price list as soon as it is announced.",
+      },
+      {
+        q: "Is financing available for townhouses?",
+        a: "Mortgage options are typically available for eligible buyers. Once pricing is announced, our advisor can connect you with banking partners to compare rates.",
+      },
+    ],
+  },
+  {
+    path: "/off-plan-near-dubai-academic-city",
+    hero: "location-hero",
+    metaTitle: "Off-Plan Homes near Dubai Academic City",
+    metaDescription:
+      "Off-plan townhouses and villas near Dubai International Academic City. The Grounds in Dubai Silicon Oasis: 1,800 homes, handover Q2 2030, about 20 minutes from DXB.",
+    eyebrow: "Off-plan",
+    h1: "Off-plan homes near Dubai International Academic City",
+    subtitle: "Townhouses and villas in Dubai Silicon Oasis, about 5 minutes from Academic City.",
+    intro: [
+      "The Grounds is an off-plan community of 1,800 townhouses and villas in Dubai Silicon Oasis, about 5 minutes from Dubai International Academic City. Handover is expected in Q2 2030.",
+      "The area is already established, with schools, a university hospital, retail and major roads nearby, and the planned Dubai Metro Blue Line is designed to serve Dubai Silicon Oasis.",
+    ],
+    facts: [
+      ["Location", "Dubai Silicon Oasis, Dubai"],
+      ["Dubai Int'l Academic City", "About 5 minutes"],
+      ["Dubai Outlet Mall", "About 15 minutes"],
+      ["DXB airport", "About 20 minutes"],
+      ["Handover", "Expected Q2 2030"],
+      ["Launch", "Expected first week of December"],
+    ],
+    highlights: [
+      { t: "Established surroundings", d: "An existing master-planned district rather than an empty site." },
+      { t: "Schools and healthcare", d: "GEMS Wellington Academy and Fakeeh University Hospital are within roughly 5 to 7 minutes." },
+      { t: "Metro on the way", d: "On the route of the planned Dubai Metro Blue Line." },
+      { t: "Priority access", d: "Register your interest ahead of the public launch for the brochure, floor plans and price list." },
+    ],
+    faqs: [
+      {
+        q: "Is The Grounds close to Dubai International Academic City?",
+        a: "Yes. The Grounds is in Dubai Silicon Oasis, about 5 minutes from Dubai International Academic City.",
+      },
+      {
+        q: "Is The Grounds off-plan?",
+        a: "Yes. The Grounds is a new launch with handover expected in Q2 2030. Prices and the payment plan are released at launch.",
+      },
+      {
+        q: "How far is The Grounds from the airport?",
+        a: "The Grounds is around 20 minutes from Dubai International Airport (DXB).",
+      },
+    ],
+  },
+];
+
+export const getLanding = (path: string) => LANDINGS.find((l) => l.path === path)!;

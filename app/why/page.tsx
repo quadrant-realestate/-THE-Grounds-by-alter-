@@ -7,9 +7,9 @@ import WhyInvestSection from "../components/WhyInvestSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
-  title: "Why The Grounds",
+  title: "Why Buy: Green Living in Dubai Silicon Oasis",
   description:
-    "Why buyers are registering for The Grounds — private gardens, walkable streets, parks and trails, and the planned Dubai Metro Blue Line.",
+    "Why buy at The Grounds: private gardens, walkable streets, parks and trails in an established master-planned district, near the planned Dubai Metro Blue Line.",
   alternates: { canonical: "/why" },
 };
 

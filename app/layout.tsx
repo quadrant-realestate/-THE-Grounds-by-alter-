@@ -97,6 +97,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     ],
   };
 
+  const websiteLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: SITE.name,
+    url: SITE_URL,
+    inLanguage: "en",
+  };
+
   return (
     <html
       lang="en"
@@ -109,6 +117,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd) }}
         />
         <SiteHeader />
         <main className="flex-1">{children}</main>

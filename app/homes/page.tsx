@@ -8,9 +8,9 @@ import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = {
-  title: "The Homes & Prices",
+  title: "Townhouses & Villas in Dubai Silicon Oasis",
   description:
-    "Choose your home at The Grounds — 3 & 4-bedroom townhouses, 4-bedroom twin villas and 3 & 4-bedroom standalone villas. Payment plan announced at launch.",
+    "Off-plan townhouses and villas in Dubai Silicon Oasis: 3 & 4-bedroom townhouses, 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. Handover Q2 2030.",
   alternates: { canonical: "/homes" },
 };
 
