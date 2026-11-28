@@ -13,11 +13,10 @@ export default function SiteFooter() {
               <span className="font-display text-3xl font-semibold text-cream">
                 The Grounds
               </span>
-              <span className="eyebrow mt-1 text-[10px] text-gold-soft">by Dubai Holding</span>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-green-soft/80">
               {SITE.tagline} — a gated community of townhouses and villas in{" "}
-              {SITE.location}, by {SITE.partner}.
+              {SITE.location}.
             </p>
           </div>
 

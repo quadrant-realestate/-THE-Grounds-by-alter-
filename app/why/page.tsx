@@ -3,7 +3,6 @@ import PageHero from "../components/PageHero";
 import WhySection from "../components/WhySection";
 import WhyVisionSection from "../components/WhyVisionSection";
 import BuyerPersonasSection from "../components/BuyerPersonasSection";
-import AboutDeveloperSection from "../components/AboutDeveloperSection";
 import WhyInvestSection from "../components/WhyInvestSection";
 import { RegisterCta } from "../components/ui";
 
@@ -26,7 +25,6 @@ export default function Page() {
       <WhySection />
       <WhyVisionSection />
       <BuyerPersonasSection />
-      <AboutDeveloperSection />
       <WhyInvestSection />
       <RegisterCta />
     </>

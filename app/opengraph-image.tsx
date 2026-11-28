@@ -81,7 +81,7 @@ export default async function OpengraphImage() {
               Townhouses &amp; villas surrounded by green
             </div>
             <div style={{ display: "flex", fontSize: 30, color: "#cdd9cf", marginTop: 26 }}>
-              1,800 homes · Dubai Holding · Handover Q2 2030
+              1,800 homes · Handover Q2 2030
             </div>
           </div>
         </div>

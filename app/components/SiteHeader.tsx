@@ -21,7 +21,6 @@ export default function SiteHeader() {
           <span className="font-display text-xl font-semibold tracking-wide text-ink sm:text-[1.6rem]">
             The Grounds
           </span>
-          <span className="eyebrow mt-0.5 text-[10px] text-gold-deep">by Dubai Holding</span>
         </Link>
 
         {/* Desktop / tablet nav */}

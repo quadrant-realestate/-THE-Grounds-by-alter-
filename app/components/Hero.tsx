@@ -35,7 +35,7 @@ export default function Hero() {
             Townhouses &amp; villas <span className="text-gold-soft">surrounded by green</span>
           </h1>
           <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft [animation-delay:220ms]">
-            A new gated community by {SITE.partner}.
+            A new gated community.
             Private gardens, parks and walking trails in Dubai Silicon Oasis —
             around 20 minutes from DXB.
           </p>
@@ -56,8 +56,6 @@ export default function Hero() {
 
           <p className="rise mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-green-soft/90 [animation-delay:400ms]">
             <span>1,800 homes</span>
-            <span aria-hidden>·</span>
-            <span>By {SITE.partner}</span>
             <span aria-hidden>·</span>
             <span>Blue Line Metro nearby</span>
           </p>

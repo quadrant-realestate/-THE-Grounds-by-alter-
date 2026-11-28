@@ -7,7 +7,7 @@ import { RegisterCta } from "../components/ui";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Questions buyers ask about The Grounds — location, developer, pricing, home types, launch date, payment plan, handover and Golden Visa eligibility.",
+    "Questions buyers ask about The Grounds — location, pricing, home types, launch date, payment plan, handover and Golden Visa eligibility.",
   alternates: { canonical: "/faq" },
 };
 
@@ -18,7 +18,7 @@ export default function Page() {
         img="faq-hero"
         eyebrow="Questions &amp; answers"
         title={<>Everything you <span className="text-gold-soft">want to know</span></>}
-        subtitle="The developer, the homes, pricing, launch, payment plan, handover and Golden Visa — answered."
+        subtitle="The homes, pricing, launch, payment plan, handover and Golden Visa — answered."
       />
       <FaqSection />
       <ContactSection />

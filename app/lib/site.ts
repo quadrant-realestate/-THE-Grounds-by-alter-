@@ -14,8 +14,6 @@ export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
 export const SITE = {
   name: "The Grounds",
   shortName: "The Grounds",
-  developer: "Dubai Holding",
-  partner: "Dubai Holding",
   tagline: "Dubai's First Vitality Community",
   location: "Dubai Silicon Oasis",
   launch: "Launching first week of December",

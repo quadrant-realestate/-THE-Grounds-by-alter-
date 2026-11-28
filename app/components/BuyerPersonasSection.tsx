@@ -11,7 +11,7 @@ const personas = [
   },
   {
     t: "Investors",
-    d: "Steady rental demand from students and the tech sector, an established district and a government-backed developer make for a resilient buy-to-let.",
+    d: "Steady rental demand from students and the tech sector and an established district make for a resilient buy-to-let.",
   },
   {
     t: "Lifestyle end-users",
