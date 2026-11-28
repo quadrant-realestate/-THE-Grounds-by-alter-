@@ -52,11 +52,13 @@ export const metadata: Metadata = {
     title: "The Grounds | Dubai's First Vitality Community",
     description,
     locale: "en_AE",
+    images: [{ url: "/og-image.jpg", width: 1200, height: 630, alt: "Aerial view of The Grounds — a green community of townhouses and villas" }],
   },
   twitter: {
     card: "summary_large_image",
     title: "The Grounds | Dubai's First Vitality Community",
     description,
+    images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
