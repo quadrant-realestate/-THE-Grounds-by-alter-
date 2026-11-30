@@ -8,8 +8,8 @@ export const SITE_URL = (
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.thegroundsaldar.com"
 ).replace(/\/$/, "");
 
-/** Blogs are hidden everywhere (pages, nav, sitemap, llms) until this is true. */
-export const BLOGS_LIVE = false;
+/** Blogs are hidden everywhere (pages, nav, sitemap, llms) until this is true. Staging review: true. */
+export const BLOGS_LIVE = true;
 
 /** Enquiry email shown on the site (optional). */
 export const CONTACT_EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? "";
