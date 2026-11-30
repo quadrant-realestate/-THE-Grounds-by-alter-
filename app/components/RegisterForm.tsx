@@ -80,7 +80,7 @@ export default function RegisterForm({
       <button
         type="submit"
         disabled={status === "sending"}
-        className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 disabled:opacity-60"
+        className="inline-flex items-center justify-center rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5 disabled:opacity-60"
       >
         {status === "sending" ? "Submitting…" : submitLabel}
       </button>

@@ -42,7 +42,7 @@ export default function SiteHeader() {
           <Link
             href="/register"
             onClick={() => setOpen(false)}
-            className="rounded-full bg-gold px-5 py-2 text-xs font-semibold text-cream transition-colors hover:bg-gold-deep sm:text-sm"
+            className="rounded-full bg-gold px-5 py-2 text-xs font-semibold text-green transition-colors hover:bg-gold-deep sm:text-sm"
           >
             Register
           </Link>

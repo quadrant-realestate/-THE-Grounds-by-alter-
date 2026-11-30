@@ -23,7 +23,7 @@ export default function SiteFooter() {
           <div className="flex flex-col items-start gap-3">
             <Link
               href="/register"
-              className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-cream transition-colors hover:bg-gold-deep"
+              className="rounded-full bg-gold px-7 py-3 text-sm font-semibold text-green transition-colors hover:bg-gold-deep"
             >
               Register your interest
             </Link>
@@ -55,7 +55,7 @@ export default function SiteFooter() {
             actual project. Details are indicative and subject to change by the
             developer. This is not the official developer website.
           </p>
-          <p className="mt-4 text-xs text-green-soft/50">
+          <p className="mt-4 text-xs text-green-soft/70">
             © {YEAR} The Grounds. All rights reserved.
           </p>
         </div>

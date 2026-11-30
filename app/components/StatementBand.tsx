@@ -28,7 +28,7 @@ export default function StatementBand() {
         </p>
         <Link
           href="/why"
-          className="mt-10 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-cream transition hover:bg-gold-deep"
+          className="mt-10 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-green transition hover:bg-gold-deep"
         >
           Why families are registering
         </Link>

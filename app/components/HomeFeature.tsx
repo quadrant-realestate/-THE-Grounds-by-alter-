@@ -47,7 +47,7 @@ export default function HomeFeature() {
           </ul>
           <Link
             href="/homes"
-            className="mt-9 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition hover:bg-gold-deep"
+            className="mt-9 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-green transition hover:bg-gold-deep"
           >
             Explore the homes
           </Link>

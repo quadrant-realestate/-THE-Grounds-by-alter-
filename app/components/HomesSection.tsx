@@ -44,7 +44,7 @@ export default function HomesSection() {
           </p>
           <Link
             href="/register"
-            className="mt-6 inline-flex rounded-full bg-gold px-6 py-3 text-sm font-semibold text-cream transition-colors hover:bg-gold-deep"
+            className="mt-6 inline-flex rounded-full bg-gold px-6 py-3 text-sm font-semibold text-green transition-colors hover:bg-gold-deep"
           >
             Get the full price list
           </Link>

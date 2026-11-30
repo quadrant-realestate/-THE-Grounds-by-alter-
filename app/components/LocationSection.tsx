@@ -33,7 +33,7 @@ export default function LocationSection() {
           <p className="mt-4 text-xs text-ink-soft/70">All drive times are approximate.</p>
           <Link
             href="/register"
-            className="mt-8 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
+            className="mt-8 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
           >
             Book a free site visit
           </Link>

@@ -19,7 +19,7 @@ export function Cta({ children, href = "/register" }: { children: React.ReactNod
   return (
     <Link
       href={href}
-      className="mt-10 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5"
+      className="mt-10 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5"
     >
       {children}
     </Link>
@@ -41,7 +41,7 @@ export function RegisterCta() {
         </p>
         <Link
           href="/register"
-          className="mt-8 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5"
+          className="mt-8 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5"
         >
           Register your interest
         </Link>

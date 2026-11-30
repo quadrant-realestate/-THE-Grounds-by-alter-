@@ -15,7 +15,7 @@ export default function ContactSection() {
         </p>
         <Link
           href="/register"
-          className="mt-8 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-cream transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
+          className="mt-8 inline-flex rounded-full bg-gold px-8 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
         >
           Register your interest
         </Link>
