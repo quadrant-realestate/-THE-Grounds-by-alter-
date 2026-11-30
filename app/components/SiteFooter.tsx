@@ -39,6 +39,8 @@ export default function SiteFooter() {
           <Link href="/villas-dubai-silicon-oasis" className="hover:text-cream">Villas in Dubai Silicon Oasis</Link>
           <Link href="/townhouses-dubai-silicon-oasis" className="hover:text-cream">Townhouses in Dubai Silicon Oasis</Link>
           <Link href="/off-plan-near-dubai-academic-city" className="hover:text-cream">Off-plan near Academic City</Link>
+          <Link href="/off-plan-villas-dubai" className="hover:text-cream">Off-plan villas in Dubai</Link>
+          <Link href="/off-plan-townhouses-dubai" className="hover:text-cream">Off-plan townhouses in Dubai</Link>
           {BLOGS_LIVE && <Link href="/blog" className="hover:text-cream">Blogs</Link>}
           <Link href="/faq" className="hover:text-cream">FAQ</Link>
         </nav>

@@ -140,6 +140,90 @@ export const LANDINGS: Landing[] = [
       },
     ],
   },
+  {
+    path: "/off-plan-villas-dubai",
+    hero: "villa",
+    metaTitle: "Off-Plan Villas in Dubai",
+    metaDescription:
+      "Off-plan villas in Dubai at The Grounds, Dubai Silicon Oasis: 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. 1,800 homes, handover Q2 2030.",
+    eyebrow: "Off-plan villas",
+    h1: "Off-plan villas in Dubai",
+    subtitle: "Twin and standalone villas with private gardens, in a gated community in Dubai Silicon Oasis.",
+    intro: [
+      "The Grounds is a new off-plan launch in Dubai Silicon Oasis: a gated community of 1,800 townhouses and villas. The villa collection has 4-bedroom twin villas and 3 and 4-bedroom standalone villas, each with a private garden.",
+      "Handover is expected in Q2 2030. Prices, floor plans and the payment plan are released at launch, and anyone who registers their interest receives them first.",
+    ],
+    facts: [
+      ["Villa types", "4-bedroom twin villas; 3 & 4-bedroom standalone villas"],
+      ["Status", "Off-plan, new launch"],
+      ["Community", "1,800 homes in a gated, green master plan"],
+      ["Location", "Dubai Silicon Oasis, Dubai"],
+      ["Handover", "Expected Q2 2030"],
+      ["Launch", "Expected first week of December"],
+    ],
+    highlights: [
+      { t: "Private gardens", d: "Every villa has its own garden, with parks and walking trails across the community." },
+      { t: "Established district", d: "Dubai Silicon Oasis is already built up, with Dubai International Academic City about 5 minutes away." },
+      { t: "Everyday needs nearby", d: "GEMS Wellington Academy and Fakeeh University Hospital are within roughly 5 to 7 minutes." },
+      { t: "Connected", d: "Around 20 minutes from DXB, and on the route of the planned Dubai Metro Blue Line." },
+    ],
+    faqs: [
+      {
+        q: "Can I buy an off-plan villa at The Grounds?",
+        a: "Yes. The Grounds offers 4-bedroom twin villas and 3 and 4-bedroom standalone villas in Dubai Silicon Oasis. Register your interest to get the brochure, floor plans and price list when they are released at launch.",
+      },
+      {
+        q: "When will the off-plan villas be handed over?",
+        a: "Handover is expected in Q2 2030.",
+      },
+      {
+        q: "What is the payment plan for the villas?",
+        a: "The payment plan is released at launch. Register your interest and our advisor will send it to you as soon as it is announced.",
+      },
+    ],
+  },
+  {
+    path: "/off-plan-townhouses-dubai",
+    hero: "townhouse",
+    metaTitle: "Off-Plan Townhouses in Dubai",
+    metaDescription:
+      "Off-plan townhouses in Dubai at The Grounds, Dubai Silicon Oasis: 3 & 4-bedroom townhouses with private gardens in a gated community of 1,800 homes. Handover Q2 2030.",
+    eyebrow: "Off-plan townhouses",
+    h1: "Off-plan townhouses in Dubai",
+    subtitle: "3 & 4-bedroom townhouses with private gardens, in a gated community in Dubai Silicon Oasis.",
+    intro: [
+      "The Grounds is a new off-plan launch in Dubai Silicon Oasis: a gated community of 1,800 townhouses and villas around parks and walking trails. The townhouses have 3 and 4 bedrooms and each comes with a private garden.",
+      "Handover is expected in Q2 2030. Prices, floor plans and the payment plan are released at launch, and anyone who registers their interest receives them first.",
+    ],
+    facts: [
+      ["Townhouse types", "3 & 4-bedroom townhouses"],
+      ["Status", "Off-plan, new launch"],
+      ["Community", "1,800 homes in a gated, green master plan"],
+      ["Location", "Dubai Silicon Oasis, Dubai"],
+      ["Handover", "Expected Q2 2030"],
+      ["Launch", "Expected first week of December"],
+    ],
+    highlights: [
+      { t: "Private gardens", d: "A garden of your own, with shared parks and trails just outside." },
+      { t: "Walkable streets", d: "Green, walkable streets and open spaces run through the master plan." },
+      { t: "Near education and retail", d: "Dubai International Academic City is about 5 minutes away and Dubai Outlet Mall about 15." },
+      { t: "Connected", d: "Around 20 minutes from DXB, and on the route of the planned Dubai Metro Blue Line." },
+    ],
+    faqs: [
+      {
+        q: "Are there off-plan townhouses at The Grounds?",
+        a: "Yes. The Grounds offers 3 and 4-bedroom townhouses in Dubai Silicon Oasis, within a community of 1,800 homes.",
+      },
+      {
+        q: "When will the off-plan townhouses be handed over?",
+        a: "Handover is expected in Q2 2030.",
+      },
+      {
+        q: "How do I get the price list for the townhouses?",
+        a: "Prices are released at launch. Register your interest and our advisor will send the price list and payment plan as soon as they are announced.",
+      },
+    ],
+  },
 ];
 
 export const getLanding = (path: string) => LANDINGS.find((l) => l.path === path)!;
