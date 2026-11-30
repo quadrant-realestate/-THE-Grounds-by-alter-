@@ -9,6 +9,7 @@ const routes = ["", "/why", "/homes", "/amenities", "/location", "/faq", "/regis
   "/off-plan-near-dubai-academic-city",
   "/off-plan-villas-dubai",
   "/off-plan-townhouses-dubai",
+  "/dubai-silicon-oasis",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

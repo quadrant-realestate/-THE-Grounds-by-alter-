@@ -224,6 +224,48 @@ export const LANDINGS: Landing[] = [
       },
     ],
   },
+  {
+    path: "/dubai-silicon-oasis",
+    hero: "location-hero",
+    metaTitle: "Dubai Silicon Oasis: Area Guide for Homebuyers",
+    metaDescription:
+      "A guide to Dubai Silicon Oasis for homebuyers: schools, healthcare, retail, airport and the planned Blue Line Metro, and how The Grounds fits in. Handover Q2 2030.",
+    eyebrow: "Area guide",
+    h1: "Dubai Silicon Oasis: an area guide for homebuyers",
+    subtitle: "Schools, healthcare, retail and the road and metro links around The Grounds.",
+    intro: [
+      "Dubai Silicon Oasis is an established master-planned district in Dubai. It is the setting for The Grounds, a gated community of 1,800 townhouses and villas with private gardens, parks and walking trails.",
+      "Dubai International Academic City is about 5 minutes away, Dubai International Airport (DXB) is around 20 minutes, and the planned Dubai Metro Blue Line is designed to link the area to the wider metro network.",
+    ],
+    facts: [
+      ["Dubai Int'l Academic City", "About 5 minutes"],
+      ["GEMS Wellington Academy", "Roughly 5 to 7 minutes"],
+      ["Fakeeh University Hospital", "Roughly 5 to 7 minutes"],
+      ["Dubai Outlet Mall", "About 15 minutes"],
+      ["DXB airport", "About 20 minutes"],
+      ["Metro", "On the route of the planned Blue Line"],
+    ],
+    highlights: [
+      { t: "Schools and education", d: "Dubai International Academic City and GEMS Wellington Academy keep the school run short." },
+      { t: "Healthcare and shopping", d: "Fakeeh University Hospital is within roughly 5 to 7 minutes, and Dubai Outlet Mall about 15." },
+      { t: "Getting around", d: "Around 20 minutes from DXB, with the planned Dubai Metro Blue Line on the way." },
+      { t: "Where The Grounds fits", d: "A green, walkable community of 1,800 homes with private gardens. Handover is expected in Q2 2030." },
+    ],
+    faqs: [
+      {
+        q: "How far is Dubai Silicon Oasis from the airport?",
+        a: "Dubai International Airport (DXB) is around 20 minutes from The Grounds in Dubai Silicon Oasis.",
+      },
+      {
+        q: "Are there schools near Dubai Silicon Oasis?",
+        a: "Yes. Dubai International Academic City is about 5 minutes away and GEMS Wellington Academy is within roughly 5 to 7 minutes of The Grounds.",
+      },
+      {
+        q: "Will there be a metro near The Grounds?",
+        a: "The Grounds is on the route of the planned Dubai Metro Blue Line, which is designed to link Dubai Silicon Oasis to the wider metro network.",
+      },
+    ],
+  },
 ];
 
 export const getLanding = (path: string) => LANDINGS.find((l) => l.path === path)!;
