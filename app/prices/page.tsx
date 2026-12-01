@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <PageHero
-        img="homes-hero"
+        img="prices-hero"
         eyebrow="Prices"
         title={<>Home types &amp; <span className="text-gold-soft">starting prices</span></>}
         subtitle="Townhouses, twin villas and standalone villas, with starting prices for each."

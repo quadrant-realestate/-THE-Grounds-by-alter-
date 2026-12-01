@@ -36,7 +36,7 @@ export default function Page() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(blogSchema) }}
       />
       <PageHero
-        img="why-hero"
+        img="blog-hero"
         eyebrow="Journal"
         title={<>Guides &amp; <span className="text-gold-soft">insights</span></>}
         subtitle="Area guides, buying tips and life at The Grounds, Dubai Silicon Oasis."

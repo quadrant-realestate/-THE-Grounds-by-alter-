@@ -15,7 +15,7 @@ export default function Page() {
   return (
     <>
       <PageHero
-        img="why-hero"
+        img="aldar-hero"
         eyebrow="The developer"
         title={<>Developed by Aldar, <span className="text-gold-soft">with Dubai Holding</span></>}
         subtitle="Dubai's first vitality community, planned as a single green master plan."

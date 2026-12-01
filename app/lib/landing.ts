@@ -144,7 +144,7 @@ export const LANDINGS: Landing[] = [
   },
   {
     path: "/off-plan-villas-dubai",
-    hero: "villa",
+    hero: "villa-pool",
     metaTitle: "Off-Plan Villas in Dubai",
     metaDescription:
       "Off-plan villas in Dubai at The Grounds, Dubai Silicon Oasis: 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. 1,081 homes in phase 1, handover Q2 2030.",
@@ -186,7 +186,7 @@ export const LANDINGS: Landing[] = [
   },
   {
     path: "/off-plan-townhouses-dubai",
-    hero: "townhouse",
+    hero: "prices-hero",
     metaTitle: "Off-Plan Townhouses in Dubai",
     metaDescription:
       "Off-plan townhouses in Dubai at The Grounds, Dubai Silicon Oasis: 3 & 4-bedroom townhouses with private gardens in a gated community with 1,081 homes in its first phase. Handover Q2 2030.",
@@ -228,7 +228,7 @@ export const LANDINGS: Landing[] = [
   },
   {
     path: "/dubai-silicon-oasis",
-    hero: "location-hero",
+    hero: "skyline",
     metaTitle: "Dubai Silicon Oasis: Area Guide for Homebuyers",
     metaDescription:
       "A guide to Dubai Silicon Oasis for homebuyers: schools, healthcare, retail, airport and the planned Blue Line Metro, and how The Grounds fits in. Handover Q2 2030.",

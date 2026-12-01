@@ -16,7 +16,7 @@ export default function Page() {
   return (
     <>
       <PageHero
-        img="amenities-hero"
+        img="master-plan-hero"
         eyebrow="The master plan"
         title={<>One connected, <span className="text-gold-soft">green community</span></>}
         subtitle="A walkable 4 million sqm master plan with parks, trails, schools and wellness spaces woven between the homes."
