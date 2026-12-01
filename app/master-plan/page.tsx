@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import MasterPlanSection from "../components/MasterPlanSection";
 import AmenitiesSection from "../components/AmenitiesSection";
@@ -6,12 +7,11 @@ import AmenitiesDetailSection from "../components/AmenitiesDetailSection";
 import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
 
-export const metadata: Metadata = {
-  title: "Master Plan: A 4 Million sqm Green Community",
-  description:
-    "The Grounds master plan: a 4 million sqm community in Dubai Silicon Oasis, with 1,081 homes in the first phase, parks, trails, schools and wellness spaces. Handover Q2 2030.",
-  alternates: { canonical: "/master-plan" },
-};
+export const metadata: Metadata = pageMeta(
+  "Master Plan: A 4 Million sqm Green Community",
+  "The Grounds master plan: a 4 million sqm community in Dubai Silicon Oasis, with 1,081 homes in the first phase, parks, trails, schools and wellness spaces. Handover Q2 2030.",
+  "/master-plan",
+);
 
 const FAQS = [
   {

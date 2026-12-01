@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import BriefSection from "../components/BriefSection";
 import WhyVisionSection from "../components/WhyVisionSection";
 import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
 
-export const metadata: Metadata = {
-  title: "Aldar: The Developer Behind The Grounds",
-  description:
-    "The Grounds is developed by Aldar in partnership with Dubai Holding: project brief, vision and what the community is designed around.",
-  alternates: { canonical: "/aldar" },
-};
+export const metadata: Metadata = pageMeta(
+  "Aldar: The Developer Behind The Grounds",
+  "The Grounds is developed by Aldar in partnership with Dubai Holding: project brief, vision and what the community is designed around.",
+  "/aldar",
+);
 
 const FAQS = [
   {

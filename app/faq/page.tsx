@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import FaqSection from "../components/FaqSection";
 import ContactSection from "../components/ContactSection";
 import { RegisterCta } from "../components/ui";
 import { FAQS } from "../lib/faqs";
 
-export const metadata: Metadata = {
-  title: "FAQ: Location, Homes, Payment Plan & Golden Visa",
-  description:
-    "Answers to common questions about The Grounds, Dubai Silicon Oasis: location, home types, pricing, launch date, payment plan, handover (Q2 2030), mortgages and Golden Visa.",
-  alternates: { canonical: "/faq" },
-};
+export const metadata: Metadata = pageMeta(
+  "FAQ: Location, Homes, Payment Plan & Golden Visa",
+  "Answers to common questions about The Grounds, Dubai Silicon Oasis: location, home types, pricing, launch date, payment plan, handover (Q2 2030), mortgages and Golden Visa.",
+  "/faq",
+);
 
 const faqSchema = {
   "@context": "https://schema.org",

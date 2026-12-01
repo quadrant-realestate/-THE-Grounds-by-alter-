@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import HomesSection from "../components/HomesSection";
 import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
 
-export const metadata: Metadata = {
-  title: "Prices: Townhouses & Villas in Dubai Silicon Oasis",
-  description:
-    "Starting prices for off-plan townhouses and villas at The Grounds, Dubai Silicon Oasis, by bedroom count and home type. Handover Q2 2030.",
-  alternates: { canonical: "/prices" },
-};
+export const metadata: Metadata = pageMeta(
+  "Prices: Townhouses & Villas in Dubai Silicon Oasis",
+  "Starting prices for off-plan townhouses and villas at The Grounds, Dubai Silicon Oasis, by bedroom count and home type. Handover Q2 2030.",
+  "/prices",
+);
 
 const FAQS = [
   {

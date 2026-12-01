@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import Link from "next/link";
 import Image from "next/image";
 import PageHero from "../components/PageHero";
@@ -7,12 +8,11 @@ import { POSTS, formatDate } from "../lib/blog";
 import { notFound } from "next/navigation";
 import { BLOGS_LIVE, SITE, SITE_URL } from "../lib/site";
 
-export const metadata: Metadata = {
-  title: "Blogs: Guides to Living and Buying at The Grounds",
-  description:
-    "Guides to Dubai Silicon Oasis, townhouses and villas, buying off-plan in Dubai and life at The Grounds.",
-  alternates: { canonical: "/blog" },
-};
+export const metadata: Metadata = pageMeta(
+  "Blogs: Guides to Living and Buying at The Grounds",
+  "Guides to Dubai Silicon Oasis, townhouses and villas, buying off-plan in Dubai and life at The Grounds.",
+  "/blog",
+);
 
 const blogSchema = {
   "@context": "https://schema.org",

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import WhySection from "../components/WhySection";
 import WhyVisionSection from "../components/WhyVisionSection";
@@ -6,12 +7,11 @@ import BuyerPersonasSection from "../components/BuyerPersonasSection";
 import WhyInvestSection from "../components/WhyInvestSection";
 import { RegisterCta } from "../components/ui";
 
-export const metadata: Metadata = {
-  title: "Why Buy: Green Living in Dubai Silicon Oasis",
-  description:
-    "Why buy at The Grounds: private gardens, walkable streets, parks and trails in an established master-planned district, near the planned Dubai Metro Blue Line.",
-  alternates: { canonical: "/why" },
-};
+export const metadata: Metadata = pageMeta(
+  "Why Buy: Green Living in Dubai Silicon Oasis",
+  "Why buy at The Grounds: private gardens, walkable streets, parks and trails in an established master-planned district, near the planned Dubai Metro Blue Line.",
+  "/why",
+);
 
 export default function Page() {
   return (

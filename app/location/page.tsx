@@ -1,16 +1,16 @@
 import type { Metadata } from "next";
+import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import LocationSection from "../components/LocationSection";
 import ConnectivitySection from "../components/ConnectivitySection";
 import NeighbourhoodSection from "../components/NeighbourhoodSection";
 import { RegisterCta } from "../components/ui";
 
-export const metadata: Metadata = {
-  title: "Location: Dubai Silicon Oasis near Academic City",
-  description:
-    "Where is The Grounds? In Dubai Silicon Oasis, minutes from Dubai International Academic City, GEMS Wellington Academy and Dubai Outlet Mall, and around 20 minutes from DXB.",
-  alternates: { canonical: "/location" },
-};
+export const metadata: Metadata = pageMeta(
+  "Location: Dubai Silicon Oasis near Academic City",
+  "Where is The Grounds? In Dubai Silicon Oasis, minutes from Dubai International Academic City, GEMS Wellington Academy and Dubai Outlet Mall, and around 20 minutes from DXB.",
+  "/location",
+);
 
 export default function Page() {
   return (
