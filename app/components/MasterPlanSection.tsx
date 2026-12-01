@@ -1,9 +1,9 @@
 import { Eyebrow } from "./ui";
 
 const highlights = [
-  { k: "1,800", v: "homes across the community" },
-  { k: "Central park", v: "a green heart with trails & lawns" },
-  { k: "Blue Line", v: "planned Dubai Metro connection" },
+  { k: "1,081", v: "homes in the first phase" },
+  { k: "4M sqm", v: "master-planned community" },
+  { k: "18 km", v: "of dedicated walking trails" },
   { k: "Q2 2030", v: "phased handover" },
 ];
 
@@ -16,10 +16,11 @@ export default function MasterPlanSection() {
           One connected, green community
         </h2>
         <p className="mt-6 max-w-2xl text-ink-soft">
-          The Grounds is planned as a single, walkable community — around 1,800
-          homes arranged along landscaped streets and wrapped around a central
-          park, with retail, schools, wellness and community spaces woven
-          between them. Everything is designed to be reached on foot or by bike,
+          The Grounds is planned as a single, walkable community — a 4 million sqm
+          master plan whose first phase has 1,081 homes arranged along landscaped
+          streets and wrapped around a central green park, with a hospital, two
+          schools, over 60 retail and dining outlets, wellness and community
+          spaces woven between them. Everything is designed to be reached on foot or by bike,
           with the planned Dubai Metro Blue Line linking the community to the
           wider city.
         </p>

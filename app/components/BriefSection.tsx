@@ -3,14 +3,16 @@ import { Eyebrow } from "./ui";
 const brief: [string, string][] = [
   ["Location", "Dubai Silicon Oasis"],
   ["Community", "Dubai's First Vitality Community"],
-  ["Homes", "1,800 in total"],
+  ["Developer", "Aldar, with Dubai Holding"],
+  ["Homes", "1,081 in phase 1 (4M sqm master plan)"],
   ["Home types", "Townhouses · Twin villas · Standalone villas"],
   ["Bedrooms", "3 & 4 bedrooms"],
   ["Setting", "Gated, around green open spaces"],
   ["Connectivity", "Near the Dubai Metro Blue Line"],
   ["Expected launch", "First week of December"],
   ["Handover", "Expected Q2 2030"],
-  ["Prices", "Announced at launch"],
+  ["Starting price", "From AED 2.65M"],
+  ["Payment plan", "60/40 · 5% down payment"],
 ];
 
 export default function BriefSection() {
@@ -24,7 +26,7 @@ export default function BriefSection() {
           </h2>
           <p className="mt-5 max-w-sm text-ink-soft">
             The essentials at a glance. Register your interest for the full
-            masterplan, home types and launch details.
+            price list, floor plans and launch details.
           </p>
         </div>
         <dl className="divide-y divide-line-light border-y border-line-light">

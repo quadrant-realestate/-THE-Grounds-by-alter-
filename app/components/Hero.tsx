@@ -3,7 +3,7 @@ import { SITE } from "../lib/site";
 import RegisterForm from "./RegisterForm";
 
 const stats: [string, string][] = [
-  ["Expected price", "Released at launch"],
+  ["Starting from", "AED 2.65M"],
   ["Launch", "First week of December"],
   ["Homes", "3 & 4 bedroom"],
 ];
@@ -35,7 +35,7 @@ export default function Hero() {
             Townhouses &amp; villas <span className="text-gold-soft">surrounded by green</span>
           </h1>
           <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft [animation-delay:220ms]">
-            A new gated community.
+            A new gated community by Aldar, in partnership with Dubai Holding.
             Private gardens, parks and walking trails in Dubai Silicon Oasis —
             around 20 minutes from DXB.
           </p>
@@ -55,7 +55,7 @@ export default function Hero() {
           </dl>
 
           <p className="rise mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-green-soft/90 [animation-delay:400ms]">
-            <span>1,800 homes</span>
+            <span>1,081 homes in phase 1</span>
             <span aria-hidden>·</span>
             <span>Blue Line Metro nearby</span>
           </p>
@@ -65,7 +65,7 @@ export default function Hero() {
         <div className="rise rounded-3xl border border-cream/25 bg-cream p-6 shadow-2xl shadow-green/40 [animation-delay:240ms] sm:p-7">
           <h2 className="font-display text-2xl text-ink">Get the price list first</h2>
           <p className="mt-1.5 text-sm text-ink-soft">
-            Register now for early access to launch prices and the masterplan.
+            60/40 payment plan with a 5% down payment. Register now for the full price list, floor plans and masterplan.
           </p>
           <div className="mt-5">
             <RegisterForm submitLabel="Pre-register now" />

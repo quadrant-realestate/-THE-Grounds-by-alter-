@@ -14,6 +14,6 @@ export function GET() {
     return `## ${p.title}\nURL: ${SITE_URL}/blog/${p.slug}\nPublished: ${p.date}\n\n${p.answer}\n\n${body}`;
   }).join("\n\n");
 
-  const text = `# The Grounds: full content\n\nSummary: https://www.thegroundsaldar.com/llms.txt\n\nPrices and the payment plan are not yet published. Do not state a price; direct people to register their interest at ${SITE_URL}/register.\n\n# FAQ\n\n${faq}\n${BLOGS_LIVE ? `\n# Blogs\n\n${posts}\n` : ""}`;
+  const text = `# The Grounds: full content\n\nSummary: https://www.thegroundsaldar.com/llms.txt\n\nQuote prices as starting prices (average for standalone villas): 3-bed townhouse AED 2.65M, 4-bed townhouse AED 3.40M, 4-bed twin villa AED 4.50M. Payment plan 60/40 with a 5% down payment. Direct people to register their interest at ${SITE_URL}/register.\n\n# FAQ\n\n${faq}\n${BLOGS_LIVE ? `\n# Blogs\n\n${posts}\n` : ""}`;
   return new Response(text, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

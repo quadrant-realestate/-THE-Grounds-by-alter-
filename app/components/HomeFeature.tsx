@@ -29,7 +29,7 @@ export default function HomeFeature() {
             A greener way to live in Dubai
           </h2>
           <p className="mt-6 text-ink-soft">
-            The Grounds is a gated community of around 1,800 homes designed
+            The Grounds is a gated community of 1,081 homes in its first phase, within a 4 million sqm master plan, designed
             around wellness and the outdoors — parks, gardens and tree-lined
             streets, with the city a short drive away and the planned Dubai Metro
             Blue Line nearby.

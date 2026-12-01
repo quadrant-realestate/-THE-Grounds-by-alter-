@@ -18,7 +18,7 @@ const display = Cormorant_Garamond({
 
 const description =
   "The Grounds — Dubai's first vitality community in Dubai Silicon Oasis. " +
-  "A gated community of 1,800 townhouses and villas " +
+  "A gated community of 1,081 townhouses and villas in its first phase " +
   "designed around wellness and outdoor living, moments from the upcoming Blue Line Metro. " +
   "Register your interest ahead of the launch.";
 
@@ -88,7 +88,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       },
     },
     additionalProperty: [
-      { "@type": "PropertyValue", name: "Total homes", value: "1,800" },
+      { "@type": "PropertyValue", name: "Total homes", value: "1,081 (first phase)" },
       {
         "@type": "PropertyValue",
         name: "Home types",

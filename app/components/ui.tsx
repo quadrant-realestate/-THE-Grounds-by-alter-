@@ -36,8 +36,8 @@ export function RegisterCta() {
           Be first in line at launch
         </h2>
         <p className="mx-auto mt-4 max-w-md text-green-soft/85">
-          Get the brochure, price list, floor plans and payment plan ahead of the
-          public launch in the first week of December.
+          Get the brochure, price list, floor plans and the 60/40 payment plan
+          ahead of the public launch in the first week of December.
         </p>
         <Link
           href="/register"

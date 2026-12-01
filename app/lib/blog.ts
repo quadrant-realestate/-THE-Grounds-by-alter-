@@ -1,5 +1,5 @@
 // Blog posts. Facts here must match the rest of the site (see lib/faqs.ts):
-// no prices, handover Q2 2030, launch first week of December.
+// prices from the developer brief, handover Q2 2030, launch first week of December.
 export type Block =
   | { type: "h2"; text: string }
   | { type: "p"; text: string }
@@ -34,7 +34,7 @@ export const POSTS: Post[] = [
     readMins: 4,
     tag: "Area guide",
     answer:
-      "Dubai Silicon Oasis is an established master-planned district in Dubai, about 5 minutes from Dubai International Academic City and around 20 minutes from DXB. The Grounds, a gated community of 1,800 townhouses and villas, sits here, with handover expected in Q2 2030.",
+      "Dubai Silicon Oasis is an established master-planned district in Dubai, about 5 minutes from Dubai International Academic City and around 20 minutes from DXB. The Grounds, a gated community of 1,081 townhouses and villas in its first phase, sits here, with handover expected in Q2 2030.",
     faqs: [
       { q: "How far is Dubai Silicon Oasis from the airport?", a: "Dubai International Airport (DXB) is around 20 minutes from The Grounds in Dubai Silicon Oasis." },
       { q: "Are there schools near Dubai Silicon Oasis?", a: "Yes. Dubai International Academic City is about 5 minutes away and GEMS Wellington Academy is within roughly 5 to 7 minutes of The Grounds." },
@@ -48,7 +48,7 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "Dubai Silicon Oasis is an established master-planned district in Dubai. It is the setting for The Grounds, a gated community of 1,800 townhouses and villas. Here is what daily life around it looks like.",
+        text: "Dubai Silicon Oasis is an established master-planned district in Dubai. It is the setting for The Grounds, a gated community of 1,081 townhouses and villas in its first phase. Here is what daily life around it looks like.",
       },
       { type: "h2", text: "Schools and education" },
       {
@@ -84,11 +84,11 @@ export const POSTS: Post[] = [
     readMins: 3,
     tag: "Buying guide",
     answer:
-      "The Grounds offers three home types: 3 and 4-bedroom townhouses, 4-bedroom twin villas and 3 and 4-bedroom standalone villas. Every home has a private garden. Floor plans, built-up areas and prices are released at launch, expected in the first week of December.",
+      "The Grounds offers three home types: 3 and 4-bedroom townhouses, 4-bedroom twin villas and 3 and 4-bedroom standalone villas. Every home has a private garden. Starting prices run from AED 2.65M for a 3-bedroom townhouse to an average of AED 5.0M for a 4-bedroom standalone villa.",
     faqs: [
       { q: "What is the difference between a twin villa and a standalone villa?", a: "A twin villa shares one wall with its neighbour, while a standalone villa stands on its own. The Grounds offers 4-bedroom twin villas and 3 and 4-bedroom standalone villas." },
       { q: "Do all homes at The Grounds have a private garden?", a: "Yes. Every townhouse and villa at The Grounds comes with a private garden." },
-      { q: "When are floor plans and prices released?", a: "Exact floor plans, built-up areas and prices are released at launch, expected in the first week of December." },
+      { q: "When are floor plans and prices released?", a: "Starting prices are from AED 2.65M (3-bedroom townhouse), AED 3.40M (4-bedroom townhouse) and AED 4.50M (4-bedroom twin villa); standalone villas average AED 4.2M to 5.0M. Floor plans are shared on registration." },
     ],
     related: [
       { href: "/homes", label: "All home types" },
@@ -98,7 +98,7 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "The Grounds offers 1,800 homes in three types. Every one comes with a private garden, so the choice comes down to space, privacy and how you live.",
+        text: "The Grounds offers 1,081 homes in its first phase, in three types. Every one comes with a private garden, so the choice comes down to space, privacy and how you live.",
       },
       { type: "h2", text: "The three home types" },
       {
@@ -118,10 +118,10 @@ export const POSTS: Post[] = [
           "How much garden and outdoor space matters to you?",
         ],
       },
-      { type: "h2", text: "What is not published yet" },
+      { type: "h2", text: "Sizes and prices" },
       {
         type: "p",
-        text: "Exact built-up areas, floor plans and prices are released at launch, expected in the first week of December. Register your interest to receive them first.",
+        text: "Average built-up areas run from 2,121 sq. ft. for a 3-bedroom townhouse to 3,553 sq. ft. for a 4-bedroom standalone villa. Starting prices are AED 2.65M (3-bedroom townhouse), AED 3.40M (4-bedroom townhouse) and AED 4.50M (4-bedroom twin villa); standalone villas average AED 4.2M and AED 5.0M. Register your interest to receive the full price list and floor plans.",
       },
     ],
   },
@@ -137,7 +137,7 @@ export const POSTS: Post[] = [
     readMins: 4,
     tag: "Buying guide",
     answer:
-      "Before buying off-plan in Dubai, confirm the payment plan, the handover date, your financing, whether the purchase may qualify for the Golden Visa, and how reservation works if you are overseas. At The Grounds, handover is expected in Q2 2030 and the payment plan is released at launch.",
+      "Before buying off-plan in Dubai, confirm the payment plan, the handover date, your financing, whether the purchase may qualify for the Golden Visa, and how reservation works if you are overseas. At The Grounds, handover is expected in Q2 2030 and the payment plan is 60/40 with a 5% down payment.",
     faqs: [
       { q: "When is handover at The Grounds?", a: "Handover is expected in Q2 2030. Dates are indicative and subject to change." },
       { q: "Can I get a mortgage on an off-plan home?", a: "Mortgage options are typically available for eligible buyers. Once pricing is announced, an advisor can connect you with banking partners to compare rates." },
@@ -156,7 +156,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "1. The payment plan" },
       {
         type: "p",
-        text: "Ask how much is due on booking, how instalments are scheduled and what is due at handover. The Grounds payment plan is released at launch.",
+        text: "Ask how much is due on booking, how instalments are scheduled and what is due at handover. The Grounds payment plan is 60/40, with a 5% initial down payment.",
       },
       { type: "h2", text: "2. The handover date" },
       {
@@ -192,9 +192,9 @@ export const POSTS: Post[] = [
     readMins: 3,
     tag: "Lifestyle",
     answer:
-      "A vitality community is planned so outdoor living and wellness are part of daily routines. The Grounds, in Dubai Silicon Oasis, is described as Dubai's first: a gated community of 1,800 townhouses and villas with private gardens, parks and walking trails.",
+      "A vitality community is planned so outdoor living and wellness are part of daily routines. The Grounds, in Dubai Silicon Oasis, is described as Dubai's first: a gated community of 1,081 townhouses and villas in its first phase with private gardens, parks and walking trails.",
     faqs: [
-      { q: "What is The Grounds?", a: "The Grounds is a gated community of 1,800 townhouses and villas in Dubai Silicon Oasis, designed around private gardens, parks, walking trails and wellness." },
+      { q: "What is The Grounds?", a: "The Grounds is a gated community of 1,081 townhouses and villas in its first phase in Dubai Silicon Oasis, designed around private gardens, parks, walking trails and wellness." },
       { q: "Does every home have outdoor space?", a: "Yes. Every home at The Grounds comes with a private garden, and parks and walking trails run through the community." },
     ],
     related: [
@@ -213,7 +213,7 @@ export const POSTS: Post[] = [
         items: [
           "A private garden with every home",
           "Parks and walking trails across the community",
-          "A gated setting of 1,800 townhouses and villas",
+          "A gated setting of 1,081 townhouses and villas in its first phase",
           "Wellness as a design theme, not an afterthought",
         ],
       },

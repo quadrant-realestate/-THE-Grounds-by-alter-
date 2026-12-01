@@ -61,8 +61,8 @@ export default function HomeFeaturesSection() {
           ))}
         </ul>
         <p className="mt-8 text-xs text-green-soft/60">
-          Exact layouts, built-up areas and finishes are released with the floor
-          plans at launch.
+          Areas shown are average built-up and plot areas. Final layouts and
+          finishes are confirmed with the floor plans.
         </p>
       </div>
     </section>

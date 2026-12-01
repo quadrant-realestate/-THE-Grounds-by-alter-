@@ -2,39 +2,37 @@ import { Eyebrow } from "./ui";
 
 const groups = [
   {
-    t: "Wellness & recreation",
+    t: "Community infrastructure",
     items: [
-      "Swimming pools",
-      "Fitness facilities",
-      "Jogging & cycling trails",
+      "Hospital",
+      "Two schools",
+      "Over 60 retail and F&B outlets",
+      "Two signature clubhouses",
+    ],
+  },
+  {
+    t: "Parks & outdoor recreation",
+    items: [
+      "Central Green Park",
+      "Neighbourhood parks",
+      "Skate parks",
+      "18 km of dedicated walking trails",
+      "12 km of cycling tracks",
       "Sports courts",
+      "Night trails and Moon Gardens",
     ],
   },
   {
-    t: "Green & outdoors",
+    t: "Wellness & leisure",
     items: [
-      "A central landscaped park",
-      "Pocket parks & lawns",
-      "Shaded walkways",
-      "Community gardens",
-    ],
-  },
-  {
-    t: "Family & education",
-    items: [
-      "Schools close by",
-      "Nurseries",
-      "Children's play areas",
-      "Safe, walkable streets",
-    ],
-  },
-  {
-    t: "Community & retail",
-    items: [
-      "Community centre",
-      "Retail & dining",
-      "Mosque",
-      "Gathering & event spaces",
+      "Fully equipped gym",
+      "Swimming pools",
+      "Dedicated spinning studio",
+      "Meditation spaces",
+      "Climbing walls",
+      "Games and social areas",
+      "Dedicated workspaces",
+      "Dining and community spaces",
     ],
   },
 ];
@@ -47,7 +45,7 @@ export default function AmenitiesDetailSection() {
         <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-cream sm:text-5xl">
           A full life, close to home
         </h2>
-        <div data-rvl className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div data-rvl className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {groups.map((g) => (
             <div key={g.t}>
               <h3 className="font-display text-xl text-gold-soft">{g.t}</h3>
@@ -66,7 +64,7 @@ export default function AmenitiesDetailSection() {
           ))}
         </div>
         <p className="mt-10 text-xs text-green-soft/60">
-          Amenities are indicative and confirmed in full at launch.
+          Facilities are as planned by the developer and subject to change.
         </p>
       </div>
     </section>

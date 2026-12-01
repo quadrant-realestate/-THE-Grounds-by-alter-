@@ -11,7 +11,7 @@ const pillars = [
   },
   {
     t: "Built for families",
-    d: "Schools, nurseries, play areas and safe, people-first streets throughout.",
+    d: "A hospital, two schools, skate parks and safe, people-first streets throughout.",
   },
   {
     t: "Smart & connected",

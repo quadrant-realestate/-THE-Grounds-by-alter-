@@ -31,6 +31,15 @@ export default function LocationSection() {
             ))}
           </dl>
           <p className="mt-4 text-xs text-ink-soft/70">All drive times are approximate.</p>
+          <a
+            href="https://maps.app.goo.gl/Xk2E3YM39YyxMQRH7?g_st=ic"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-6 inline-block text-sm font-medium text-gold-deep underline-offset-4 hover:underline"
+          >
+            View The Grounds on Google Maps →
+          </a>
+          <br />
           <Link
             href="/register"
             className="mt-8 inline-flex rounded-full bg-gold px-7 py-3.5 text-sm font-semibold text-green transition-transform hover:-translate-y-0.5 hover:bg-gold-deep"
