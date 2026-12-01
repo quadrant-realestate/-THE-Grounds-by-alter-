@@ -5,12 +5,12 @@ import { useState } from "react";
 import { BLOGS_LIVE } from "../lib/site";
 
 const nav = [
-  { href: "/why", label: "Why" },
+  { href: "/master-plan", label: "Master Plan" },
   { href: "/homes", label: "Homes" },
-  { href: "/amenities", label: "Amenities" },
+  { href: "/prices", label: "Prices" },
   { href: "/location", label: "Location" },
+  { href: "/aldar", label: "Aldar" },
   ...(BLOGS_LIVE ? [{ href: "/blog", label: "Blogs" }] : []),
-  { href: "/faq", label: "FAQ" },
 ];
 
 export default function SiteHeader() {
@@ -26,7 +26,7 @@ export default function SiteHeader() {
         </Link>
 
         {/* Desktop / tablet nav */}
-        <nav className="hidden items-center gap-8 md:flex">
+        <nav className="hidden items-center gap-6 md:flex lg:gap-8">
           {nav.map((n) => (
             <Link
               key={n.href}
@@ -44,7 +44,7 @@ export default function SiteHeader() {
             onClick={() => setOpen(false)}
             className="rounded-full bg-gold px-5 py-2 text-xs font-semibold text-green transition-colors hover:bg-gold-deep sm:text-sm"
           >
-            Register
+            Register Interest
           </Link>
 
           {/* Mobile menu toggle */}

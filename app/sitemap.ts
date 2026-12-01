@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { BLOGS_LIVE, SITE_URL } from "./lib/site";
 import { POSTS } from "./lib/blog";
 
-const routes = ["", "/why", "/homes", "/amenities", "/location", "/faq", "/register",
+const routes = ["", "/master-plan", "/prices", "/aldar", "/why", "/homes", "/amenities", "/location", "/faq", "/register",
   ...(BLOGS_LIVE ? ["/blog", ...POSTS.map((p) => `/blog/${p.slug}`)] : []),
   "/villas-dubai-silicon-oasis",
   "/townhouses-dubai-silicon-oasis",
