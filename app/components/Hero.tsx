@@ -23,7 +23,7 @@ export default function Hero() {
         sizes="100vw"
         className="kenburns object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-br from-green/95 via-green/75 to-green/45" />
+      <div className="absolute inset-0 bg-gradient-to-r from-green/90 via-green/60 to-green/25" />
 
       <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-5 pb-16 pt-28 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14 lg:pt-32">
         {/* Left — headline + stats */}

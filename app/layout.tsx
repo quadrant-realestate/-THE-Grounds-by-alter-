@@ -7,6 +7,7 @@ import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import Analytics from "./components/Analytics";
 import ScrollReveal from "./components/ScrollReveal";
+import MobileBar from "./components/MobileBar";
 
 const display = Cormorant_Garamond({
   subsets: ["latin"],
@@ -125,6 +126,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <SiteFooter />
         <ScrollReveal />
+        <MobileBar />
         <Analytics />
       </body>
     </html>

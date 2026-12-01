@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Eyebrow } from "./ui";
+import CountUp from "./CountUp";
 
 const highlights = [
   { k: "1,081", v: "homes in the first phase" },
@@ -28,7 +29,7 @@ export default function MasterPlanSection() {
         <div data-rvl className="mt-14 grid gap-px overflow-hidden rounded-2xl border border-line-light bg-line-light sm:grid-cols-2 lg:grid-cols-4">
           {highlights.map((h) => (
             <div key={h.k} className="bg-cream px-6 py-8">
-              <p className="font-display text-3xl text-gold-deep">{h.k}</p>
+              <p className="font-display text-3xl text-gold-deep"><CountUp value={h.k} /></p>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{h.v}</p>
             </div>
           ))}
