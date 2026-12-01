@@ -21,3 +21,6 @@ export const SITE = {
   location: "Dubai Silicon Oasis",
   launch: "Launching first week of December",
 } as const;
+
+/** Public contact number, shown as a Call button. */
+export const PHONE = { display: "+971 50 919 5194", tel: "+971509195194" } as const;

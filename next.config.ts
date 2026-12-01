@@ -2,6 +2,9 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   /* config options here */
+  async redirects() {
+    return [{ source: "/aldar", destination: "/developer", permanent: true }];
+  },
   cacheComponents: true,
   partialPrefetching: true,
   images: {

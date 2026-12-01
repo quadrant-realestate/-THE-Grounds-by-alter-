@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { BLOGS_LIVE, CONTACT_EMAIL, SITE } from "../lib/site";
+import { BLOGS_LIVE, CONTACT_EMAIL, PHONE, SITE } from "../lib/site";
 
 const YEAR = new Date().getFullYear();
 
@@ -27,6 +27,9 @@ export default function SiteFooter() {
             >
               Register your interest
             </Link>
+            <a href={`tel:${PHONE.tel}`} className="text-sm text-green-soft hover:text-cream">
+              Call {PHONE.display}
+            </a>
             {CONTACT_EMAIL && (
               <a href={`mailto:${CONTACT_EMAIL}`} className="text-sm text-green-soft hover:text-cream">
                 {CONTACT_EMAIL}

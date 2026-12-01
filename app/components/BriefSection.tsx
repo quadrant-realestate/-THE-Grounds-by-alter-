@@ -3,7 +3,7 @@ import { Eyebrow } from "./ui";
 const brief: [string, string][] = [
   ["Location", "Dubai Silicon Oasis"],
   ["Community", "Dubai's First Vitality Community"],
-  ["Developer", "Aldar, with Dubai Holding"],
+  ["Developer", "Dubai Holding"],
   ["Homes", "1,081 in phase 1 (4M sqm master plan)"],
   ["Home types", "Townhouses · Twin villas · Standalone villas"],
   ["Bedrooms", "3 & 4 bedrooms"],

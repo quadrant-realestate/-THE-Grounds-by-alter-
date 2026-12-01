@@ -2,14 +2,14 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { BLOGS_LIVE } from "../lib/site";
+import { BLOGS_LIVE, PHONE } from "../lib/site";
 
 const nav = [
   { href: "/master-plan", label: "Master Plan" },
   { href: "/homes", label: "Homes" },
   { href: "/prices", label: "Prices" },
   { href: "/location", label: "Location" },
-  { href: "/aldar", label: "Aldar" },
+  { href: "/developer", label: "Developer" },
   ...(BLOGS_LIVE ? [{ href: "/blog", label: "Blogs" }] : []),
 ];
 
@@ -39,6 +39,16 @@ export default function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a
+            href={`tel:${PHONE.tel}`}
+            aria-label={`Call ${PHONE.display}`}
+            className="flex h-9 items-center gap-2 rounded-full border border-line-light px-3 text-xs font-semibold text-ink transition-colors hover:bg-line-light/50 sm:px-4 sm:text-sm"
+          >
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" />
+            </svg>
+            <span className="hidden sm:inline">Call</span>
+          </a>
           <Link
             href="/register"
             onClick={() => setOpen(false)}
@@ -88,6 +98,9 @@ export default function SiteHeader() {
                 {n.label}
               </Link>
             ))}
+            <a href={`tel:${PHONE.tel}`} className="block py-3.5 font-semibold text-ink">
+              Call {PHONE.display}
+            </a>
           </div>
         </nav>
       )}

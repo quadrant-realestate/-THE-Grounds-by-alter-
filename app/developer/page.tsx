@@ -7,15 +7,15 @@ import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
-  "Aldar: The Developer Behind The Grounds",
-  "The Grounds is developed by Aldar in partnership with Dubai Holding: project brief, vision and what the community is designed around.",
-  "/aldar",
+  "Developer: Dubai Holding and The Grounds",
+  "The Grounds is developed by Dubai Holding: project brief, vision and what the community is designed around.",
+  "/developer",
 );
 
 const FAQS = [
   {
     q: "Who is the developer of The Grounds?",
-    a: "The Grounds is developed by Aldar in partnership with Dubai Holding.",
+    a: "The Grounds is developed by Dubai Holding.",
   },
   {
     q: "What is a vitality community?",
@@ -31,14 +31,14 @@ export default function Page() {
   return (
     <>
       <PageHero
-        img="aldar-hero"
+        img="developer-hero"
         eyebrow="The developer"
-        title={<>Developed by Aldar, <span className="text-gold-soft">with Dubai Holding</span></>}
+        title={<>Developed by <span className="text-gold-soft">Dubai Holding</span></>}
         subtitle="Dubai's first vitality community, planned as a single green master plan."
       />
       <BriefSection />
       <WhyVisionSection />
-      <PageFaq path="/aldar" name="Aldar" faqs={FAQS} />
+      <PageFaq path="/developer" name="Developer" faqs={FAQS} />
       <RegisterCta />
     </>
   );

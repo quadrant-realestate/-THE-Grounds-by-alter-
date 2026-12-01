@@ -35,7 +35,7 @@ export default function Hero() {
             Townhouses &amp; villas <span className="text-gold-soft">surrounded by green</span>
           </h1>
           <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft [animation-delay:220ms]">
-            A new gated community by Aldar, in partnership with Dubai Holding.
+            A new gated community by Dubai Holding.
             Private gardens, parks and walking trails in Dubai Silicon Oasis —
             around 20 minutes from DXB.
           </p>
