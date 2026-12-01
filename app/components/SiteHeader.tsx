@@ -26,7 +26,7 @@ export default function SiteHeader() {
         </Link>
 
         {/* Desktop / tablet nav */}
-        <nav className="hidden items-center gap-6 md:flex lg:gap-8">
+        <nav className="hidden items-center gap-8 lg:flex">
           {nav.map((n) => (
             <Link
               key={n.href}
@@ -53,7 +53,7 @@ export default function SiteHeader() {
             onClick={() => setOpen((v) => !v)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="flex h-9 w-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-line-light/50 md:hidden"
+            className="flex h-9 w-9 items-center justify-center rounded-full text-ink transition-colors hover:bg-line-light/50 lg:hidden"
           >
             <svg
               viewBox="0 0 24 24"
@@ -76,7 +76,7 @@ export default function SiteHeader() {
 
       {/* Mobile dropdown */}
       {open && (
-        <nav className="menu-in border-t border-line-light/70 bg-cream/95 backdrop-blur-md md:hidden">
+        <nav className="menu-in border-t border-line-light/70 bg-cream/95 backdrop-blur-md lg:hidden">
           <div className="mx-auto max-w-6xl px-5 sm:px-8">
             {nav.map((n) => (
               <Link

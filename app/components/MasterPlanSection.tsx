@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Eyebrow } from "./ui";
 
 const highlights = [
@@ -31,6 +32,15 @@ export default function MasterPlanSection() {
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">{h.v}</p>
             </div>
           ))}
+        </div>
+        <div data-rvl className="relative mt-10 aspect-[16/8] overflow-hidden rounded-2xl border border-line-light">
+          <Image
+            src="/img/grounds-render.jpg"
+            alt="Artist's impression of The Grounds: homes arranged around parks and walking trails"
+            fill
+            sizes="(max-width: 1152px) 100vw, 1152px"
+            className="object-cover"
+          />
         </div>
         <p className="mt-8 text-xs text-ink-soft/70">
           The full master plan and site map are released at launch.
