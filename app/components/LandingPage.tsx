@@ -10,6 +10,7 @@ const PRICE_TYPE: Record<string, "townhouse" | "villa"> = {
   "/off-plan-villas-dubai": "villa",
   "/townhouses-dubai-silicon-oasis": "townhouse",
   "/off-plan-townhouses-dubai": "townhouse",
+  "/new-townhouse-launches-dubai-2026": "townhouse",
 };
 
 export default function LandingPage({ page }: { page: Landing }) {

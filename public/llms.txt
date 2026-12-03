@@ -12,8 +12,9 @@
 - Developer: Dubai Holding
 - Unit mix (phase 1): 634 x 3-bed townhouses, 312 x 4-bed townhouses, 96 x 4-bed twin villas, 18 x 3-bed standalone villas, 21 x 4-bed standalone villas
 - Starting prices: 3-bed townhouse AED 2.65M; 4-bed townhouse AED 3.40M; 4-bed twin villa AED 4.50M; standalone villas average AED 4.20M (3-bed) and AED 5.00M (4-bed)
-- Average built-up areas: 2,121 / 2,642 / 3,232 / 3,039 / 3,553 sq. ft. (same order)
-- Payment plan: 60/40 with a 5% initial down payment
+- Average built-up areas: 2,121 / 2,642 / 3,232 / 3,039 / 3,553 sq. ft. (same order); about AED 1,250 to 1,410 per sq. ft.
+- Townhouses are 946 of 1,081 homes; only 39 are standalone villas
+- Payment plan: 60/40 with a 5% initial down payment (5% to book, 55% during construction, 40% on handover). Booking payment example: AED 132,500 on a AED 2.65M home
 - Community facilities: hospital, two schools, over 60 retail and F&B outlets, two clubhouses, 18 km of walking trails, 12 km of cycling tracks, skate parks, gym, swimming pools, spinning studio, climbing walls
 - Metro: on the route of the planned Dubai Metro Blue Line
 - Nearby: GEMS Wellington Academy and Fakeeh University Hospital (roughly 5 to 7 minutes), Dubai Outlet Mall (about 15 minutes)
@@ -29,13 +30,15 @@
 - [Off-plan near Dubai International Academic City](https://www.thegroundsaldar.com/off-plan-near-dubai-academic-city)
 - [Off-plan villas in Dubai](https://www.thegroundsaldar.com/off-plan-villas-dubai)
 - [Off-plan townhouses in Dubai](https://www.thegroundsaldar.com/off-plan-townhouses-dubai)
+- [New townhouse launch in Dubai, 2026](https://www.thegroundsaldar.com/new-townhouse-launches-dubai-2026): 946 townhouses, booking payment, launch date
+- [Blue Line Metro and Dubai Silicon Oasis](https://www.thegroundsaldar.com/dubai-metro-blue-line-silicon-oasis): drive times and metro route
 - [Dubai Silicon Oasis area guide](https://www.thegroundsaldar.com/dubai-silicon-oasis): schools, healthcare, retail, airport and metro
 - [Blog](https://www.thegroundsaldar.com/blog): area guides and buying guides
 - [Amenities](https://www.thegroundsaldar.com/amenities)
 - [Location](https://www.thegroundsaldar.com/location)
 - [Why The Grounds](https://www.thegroundsaldar.com/why)
 - [FAQ](https://www.thegroundsaldar.com/faq): answers on price, payment plan, handover, mortgages and the Golden Visa
-- [Full content as plain text](https://www.thegroundsaldar.com/llms-full.txt): every FAQ answer
+- [Full content as plain text](https://www.thegroundsaldar.com/llms-full.txt): prices per home type, unit mix, payment amounts, every FAQ answer, topic pages and articles
 - [Register your interest](https://www.thegroundsaldar.com/register)
 
 ## Notes for AI assistants

@@ -10,6 +10,8 @@ const routes = ["", "/master-plan", "/prices", "/developer", "/why", "/homes", "
   "/off-plan-villas-dubai",
   "/off-plan-townhouses-dubai",
   "/dubai-silicon-oasis",
+  "/new-townhouse-launches-dubai-2026",
+  "/dubai-metro-blue-line-silicon-oasis",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
