@@ -109,6 +109,21 @@ export const POSTS: Post[] = [
           "3 and 4-bedroom standalone villas",
         ],
       },
+      { type: "h2", text: "How they compare on price and space" },
+      {
+        type: "ul",
+        items: [
+          "3-bedroom townhouse: from AED 2.65M, about 2,121 sq. ft. built-up on average (roughly AED 1,250 per sq. ft.)",
+          "4-bedroom townhouse: from AED 3.40M, about 2,642 sq. ft. (roughly AED 1,290 per sq. ft.)",
+          "4-bedroom twin villa: from AED 4.50M, about 3,232 sq. ft. (roughly AED 1,390 per sq. ft.)",
+          "3-bedroom standalone villa: average AED 4.20M, about 3,039 sq. ft. (roughly AED 1,380 per sq. ft.)",
+          "4-bedroom standalone villa: average AED 5.00M, about 3,553 sq. ft. (roughly AED 1,410 per sq. ft.)",
+        ],
+      },
+      {
+        type: "p",
+        text: "Townhouses are the most affordable way into The Grounds and make up 946 of the 1,081 homes in phase one. Villas cost more per square foot, and only 39 are standalone, so they are the scarce option. The payment plan is the same for all of them: 60/40 with a 5% down payment, with handover expected in Q2 2030. Figures are indicative until the official price list is released.",
+      },
       { type: "h2", text: "Questions worth asking yourself" },
       {
         type: "ul",

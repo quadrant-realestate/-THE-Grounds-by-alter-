@@ -14,7 +14,8 @@ const rows = [
 const aed = (n: number) => `AED ${Math.round(n).toLocaleString("en-US")}`;
 const m = (n: number) => `AED ${(n / 1e6).toFixed(2)}M`;
 
-export default function PriceBreakdownSection() {
+export default function PriceBreakdownSection({ only }: { only?: "townhouse" | "villa" }) {
+  const shown = only ? rows.filter((r) => r.home.includes(only)) : rows;
   return (
     <section className="bg-cream">
       <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
@@ -42,7 +43,7 @@ export default function PriceBreakdownSection() {
               </tr>
             </thead>
             <tbody className="text-ink">
-              {rows.map((r) => (
+              {shown.map((r) => (
                 <tr key={r.home} className="border-b border-line-light last:border-0">
                   <th scope="row" className="px-5 py-4 font-medium">{r.home}</th>
                   <td className="px-5 py-4">

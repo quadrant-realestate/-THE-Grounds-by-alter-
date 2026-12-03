@@ -3,6 +3,14 @@ import PageHero from "./PageHero";
 import { Eyebrow, RegisterCta } from "./ui";
 import { LANDINGS, type Landing } from "../lib/landing";
 import { SITE_URL } from "../lib/site";
+import PriceBreakdownSection from "./PriceBreakdownSection";
+
+const PRICE_TYPE: Record<string, "townhouse" | "villa"> = {
+  "/villas-dubai-silicon-oasis": "villa",
+  "/off-plan-villas-dubai": "villa",
+  "/townhouses-dubai-silicon-oasis": "townhouse",
+  "/off-plan-townhouses-dubai": "townhouse",
+};
 
 export default function LandingPage({ page }: { page: Landing }) {
   const url = `${SITE_URL}${page.path}`;
@@ -58,6 +66,8 @@ export default function LandingPage({ page }: { page: Landing }) {
           </dl>
         </div>
       </section>
+
+      {PRICE_TYPE[page.path] && <PriceBreakdownSection only={PRICE_TYPE[page.path]} />}
 
       <section className="bg-green text-green-soft">
         <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">

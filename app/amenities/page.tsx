@@ -4,6 +4,7 @@ import PageHero from "../components/PageHero";
 import AmenitiesSection from "../components/AmenitiesSection";
 import AmenitiesDetailSection from "../components/AmenitiesDetailSection";
 import LifestyleSection from "../components/LifestyleSection";
+import CommunityFactsSection from "../components/CommunityFactsSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = pageMeta(
@@ -22,6 +23,7 @@ export default function Page() {
         subtitle="Swimming pools, parks and trails, wellness, play and retail — all woven through the community."
       />
       <AmenitiesSection />
+      <CommunityFactsSection />
       <AmenitiesDetailSection />
       <LifestyleSection />
       <RegisterCta />

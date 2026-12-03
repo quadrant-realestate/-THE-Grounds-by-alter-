@@ -18,13 +18,13 @@ const display = Cormorant_Garamond({
 });
 
 const description =
-  "The Grounds: Dubai's first vitality community in Dubai Silicon Oasis. " +
-  "1,081 townhouses and villas in phase one, from AED 2.65M. Register your interest.";
+  "Townhouses and villas at The Grounds, Dubai Silicon Oasis, from AED 2.65M. " +
+  "60/40 payment plan, 5% down, handover Q2 2030. Register your interest for the price list.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "The Grounds | Dubai's First Vitality Community, Silicon Oasis",
+    default: "The Grounds Dubai | Townhouses & Villas from AED 2.65M",
     template: "%s | The Grounds",
   },
   description,
