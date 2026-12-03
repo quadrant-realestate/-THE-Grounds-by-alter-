@@ -8,7 +8,7 @@ import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
-  "Prices: Townhouses & Villas in Dubai Silicon Oasis",
+  "Townhouse & Villa Prices, Dubai Silicon Oasis",
   "Starting prices for off-plan townhouses and villas at The Grounds, Dubai Silicon Oasis, by bedroom count and home type. Handover Q2 2030.",
   "/prices",
 );
