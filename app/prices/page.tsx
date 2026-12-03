@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import HomesSection from "../components/HomesSection";
+import PriceBreakdownSection from "../components/PriceBreakdownSection";
 import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
 import PageFaq from "../components/PageFaq";
@@ -37,6 +38,7 @@ export default function Page() {
         subtitle="Townhouses, twin villas and standalone villas, with starting prices for each."
       />
       <HomesSection />
+      <PriceBreakdownSection />
       <BuyingStepsSection />
       <PageFaq path="/prices" name="Prices" faqs={FAQS} />
       <RegisterCta />

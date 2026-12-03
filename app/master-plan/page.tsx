@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import MasterPlanSection from "../components/MasterPlanSection";
+import UnitMixSection from "../components/UnitMixSection";
 import AmenitiesSection from "../components/AmenitiesSection";
 import AmenitiesDetailSection from "../components/AmenitiesDetailSection";
 import { RegisterCta } from "../components/ui";
@@ -38,6 +39,7 @@ export default function Page() {
         subtitle="A walkable 4 million sqm master plan with parks, trails, schools and wellness spaces woven between the homes."
       />
       <MasterPlanSection />
+      <UnitMixSection />
       <AmenitiesSection />
       <AmenitiesDetailSection />
       <PageFaq path="/master-plan" name="Master plan" faqs={FAQS} />

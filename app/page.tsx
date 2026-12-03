@@ -10,6 +10,8 @@ import { POSTS } from "./lib/blog";
 import { BLOGS_LIVE } from "./lib/site";
 
 const explore = [
+  { href: "/prices", img: "prices-hero", t: "Prices", d: "Starting prices and the 60/40 payment plan." },
+  { href: "/master-plan", img: "master-plan-hero", t: "Master Plan", d: "1,081 homes in a 4 million sqm community." },
   { href: "/why", img: "garden", t: "Why The Grounds", d: "A calmer, greener way to live in Dubai." },
   { href: "/homes", img: "villa-living", t: "The Homes", d: "Townhouses, twin & standalone villas." },
   { href: "/amenities", img: "dining", t: "Amenities", d: "Everything your family needs, close by." },
@@ -28,7 +30,7 @@ export default function Home() {
           <h2 className="mt-5 max-w-2xl font-display text-3xl leading-tight text-ink sm:text-5xl">
             Discover The Grounds
           </h2>
-          <div data-rvl className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div data-rvl className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {explore.map((e) => (
               <Link
                 key={e.href}
