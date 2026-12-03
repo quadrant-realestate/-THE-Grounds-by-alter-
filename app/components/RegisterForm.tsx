@@ -86,7 +86,7 @@ export default function RegisterForm({
       </button>
       {status === "error" && (
         <p className="text-sm text-gold-deep">
-          Something went wrong — please try again in a moment.
+          Something went wrong — please try again, or call us on +971 50 919 5194.
         </p>
       )}
     </form>

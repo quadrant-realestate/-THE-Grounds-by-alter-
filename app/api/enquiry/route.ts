@@ -21,14 +21,14 @@ type Lead = {
   receivedAt: string;
 };
 
-async function emailLead(lead: Lead) {
+async function emailLead(lead: Lead): Promise<boolean> {
   const { SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASS, LEAD_EMAIL_TO, LEAD_EMAIL_FROM } =
     process.env;
 
   // Skip silently if email delivery isn't configured yet.
   if (!SMTP_HOST || !SMTP_USER || !SMTP_PASS || !LEAD_EMAIL_TO) {
     console.warn("[enquiry] SMTP not configured — email not sent");
-    return;
+    return false;
   }
 
   const port = Number(SMTP_PORT) || 587;
@@ -118,8 +118,27 @@ async function emailLead(lead: Lead) {
       messageId: info.messageId,
       response: info.response,
     });
+    return info.accepted.length > 0;
   } catch (err) {
     console.error("[enquiry] email delivery failed", err);
+    return false;
+  }
+}
+
+async function postWebhook(lead: Lead): Promise<boolean> {
+  const url = process.env.ENQUIRY_WEBHOOK_URL;
+  if (!url) return false;
+  try {
+    const res = await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(lead),
+    });
+    if (!res.ok) console.error("[enquiry] webhook failed", res.status);
+    return res.ok;
+  } catch (err) {
+    console.error("[enquiry] webhook failed", err);
+    return false;
   }
 }
 
@@ -155,17 +174,14 @@ export async function POST(request: Request) {
   // Always log so leads are visible in runtime logs even if delivery fails.
   console.log("[enquiry] new lead", lead);
 
-  const webhook = process.env.ENQUIRY_WEBHOOK_URL;
-  await Promise.allSettled([
-    emailLead(lead),
-    webhook
-      ? fetch(webhook, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(lead),
-        })
-      : Promise.resolve(),
-  ]);
+  const results = await Promise.all([emailLead(lead), postWebhook(lead)]);
+
+  // Only tell the visitor "thank you" if at least one channel got the lead,
+  // so a delivery outage shows an error (and they can call) instead of losing it silently.
+  if (!results.some(Boolean)) {
+    console.error("[enquiry] LEAD NOT DELIVERED", lead);
+    return NextResponse.json({ ok: false, error: "Delivery failed" }, { status: 502 });
+  }
 
   return NextResponse.json({ ok: true });
 }
