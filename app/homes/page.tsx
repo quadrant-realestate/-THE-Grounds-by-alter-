@@ -3,6 +3,7 @@ import { pageMeta } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import HomeFeaturesSection from "../components/HomeFeaturesSection";
 import BriefSection from "../components/BriefSection";
+import HomeTypesGuideSection from "../components/HomeTypesGuideSection";
 import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = pageMeta(
@@ -21,6 +22,7 @@ export default function Page() {
         subtitle="3 & 4-bedroom townhouses, twin villas and standalone villas — each with a private garden."
       />
       <BriefSection />
+      <HomeTypesGuideSection />
       <HomeFeaturesSection />
       <RegisterCta />
     </>

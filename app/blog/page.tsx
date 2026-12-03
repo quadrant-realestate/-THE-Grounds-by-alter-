@@ -9,7 +9,7 @@ import { notFound } from "next/navigation";
 import { BLOGS_LIVE, SITE, SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = pageMeta(
-  "Blogs: Guides to Living and Buying at The Grounds",
+  "Blog: Guides to Living and Buying Here",
   "Guides to Dubai Silicon Oasis, townhouses and villas, buying off-plan in Dubai and life at The Grounds.",
   "/blog",
 );
@@ -45,6 +45,12 @@ export default function Page() {
       <section className="bg-cream">
         <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
           <Eyebrow>Latest articles</Eyebrow>
+          <p className="mt-5 max-w-2xl leading-relaxed text-ink-soft">
+            Plain-language guides for anyone considering a townhouse or villa in Dubai Silicon Oasis: what daily life in
+            the area is like, how to choose between a townhouse and a villa, what a vitality community is, and a short
+            checklist for buying off-plan in Dubai. For prices and the payment plan, see the{" "}
+            <Link href="/prices" className="text-gold-deep underline">prices page</Link>.
+          </p>
           <div data-rvl className="mt-10 grid gap-8 md:grid-cols-2">
             {POSTS.map((p) => (
               <Link

@@ -1,9 +1,39 @@
 import type { NextConfig } from "next";
 
+// Every non-canonical hostname (bare domain and the *.vercel.app aliases) is redirected to the www site,
+// keeping the full path, so pages, images and assets all resolve to one canonical address.
+const CANONICAL = "https://www.thegroundsaldar.com";
+const ALIAS_HOSTS = [
+  "thegroundsaldar.com",
+  "the-grounds-by-alter.vercel.app",
+  "the-grounds-dubai.vercel.app",
+];
+
 const nextConfig: NextConfig = {
   /* config options here */
   async redirects() {
-    return [{ source: "/aldar", destination: "/developer", permanent: true }];
+    return [
+      ...ALIAS_HOSTS.map((host) => ({
+        source: "/:path*",
+        has: [{ type: "host" as const, value: host }],
+        destination: `${CANONICAL}/:path*`,
+        permanent: true,
+      })),
+      { source: "/aldar", destination: "/developer", permanent: true },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
   },
   cacheComponents: true,
   partialPrefetching: true,

@@ -7,9 +7,9 @@ export default function RegisterSection() {
       <div className="mx-auto grid max-w-6xl gap-12 px-5 py-24 sm:px-8 lg:grid-cols-2 lg:gap-16">
         <div>
           <Eyebrow tone="dark">Register your interest</Eyebrow>
-          <h2 className="mt-5 font-display text-3xl leading-tight text-cream sm:text-5xl">
+          <h1 className="mt-5 font-display text-3xl leading-tight text-cream sm:text-5xl">
             Be first in line at launch
-          </h2>
+          </h1>
           <p className="mt-6 max-w-md text-lg font-light leading-relaxed text-green-soft/90">
             Leave your details and get the brochure, price list, floor plans and
             payment plan — ahead of the public launch in the first week of

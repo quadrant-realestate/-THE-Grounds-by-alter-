@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMeta } from "../lib/seo";
 import RegisterSection from "../components/RegisterSection";
+import RegisterNextSteps from "../components/RegisterNextSteps";
 
 export const metadata: Metadata = pageMeta(
   "Register Your Interest: Priority Access",
@@ -9,5 +10,10 @@ export const metadata: Metadata = pageMeta(
 );
 
 export default function Page() {
-  return <RegisterSection />;
+  return (
+    <>
+      <RegisterSection />
+      <RegisterNextSteps />
+    </>
+  );
 }

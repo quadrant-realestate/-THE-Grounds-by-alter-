@@ -7,7 +7,7 @@ import { RegisterCta } from "../components/ui";
 import { FAQS } from "../lib/faqs";
 
 export const metadata: Metadata = pageMeta(
-  "FAQ: Location, Homes, Payment Plan & Golden Visa",
+  "FAQ: Payment Plan, Homes, Location & Visa",
   "Answers to common questions about The Grounds, Dubai Silicon Oasis: location, home types, pricing, launch date, payment plan, handover (Q2 2030), mortgages and Golden Visa.",
   "/faq",
 );
