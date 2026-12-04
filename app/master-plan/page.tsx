@@ -10,7 +10,7 @@ import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
   "Master Plan: A 4 Million sqm Green Community",
-  "The Grounds master plan: a 4 million sqm community in Dubai Silicon Oasis, with 1,081 homes in the first phase, parks, trails, schools and wellness spaces. Handover Q2 2030.",
+  "The Grounds master plan: a 4 million sqm community in Dubai Silicon Oasis with 1,081 first-phase homes, parks, trails and schools. Handover Q2 2030.",
   "/master-plan",
 );
 

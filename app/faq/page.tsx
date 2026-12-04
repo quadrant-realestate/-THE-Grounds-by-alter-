@@ -8,7 +8,7 @@ import { FAQS } from "../lib/faqs";
 
 export const metadata: Metadata = pageMeta(
   "FAQ: Payment Plan, Homes, Location & Visa",
-  "Answers to common questions about The Grounds, Dubai Silicon Oasis: location, home types, pricing, launch date, payment plan, handover (Q2 2030), mortgages and Golden Visa.",
+  "Answers about The Grounds, Dubai Silicon Oasis: location, home types, pricing, payment plan, handover (Q2 2030), mortgages and the Golden Visa.",
   "/faq",
 );
 

@@ -8,7 +8,7 @@ import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
   "Developer: Dubai Holding and The Grounds",
-  "The Grounds is developed by Dubai Holding: project brief, vision and what the community is designed around.",
+  "The Grounds is developed by Dubai Holding. Read the project brief, the vision and what the community in Dubai Silicon Oasis is designed around.",
   "/developer",
 );
 

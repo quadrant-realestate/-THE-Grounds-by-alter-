@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { pageMeta } from "../lib/seo";
+import { pageMeta, residenceLd } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import HomesSection from "../components/HomesSection";
 import PriceBreakdownSection from "../components/PriceBreakdownSection";
@@ -31,6 +31,7 @@ const FAQS = [
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(residenceLd) }} />
       <PageHero
         img="prices-hero"
         eyebrow="Prices"

@@ -9,7 +9,7 @@ import { RegisterCta } from "../components/ui";
 
 export const metadata: Metadata = pageMeta(
   "Location: Dubai Silicon Oasis & Academic City",
-  "Where is The Grounds? In Dubai Silicon Oasis, minutes from Dubai International Academic City, GEMS Wellington Academy and Dubai Outlet Mall, and around 20 minutes from DXB.",
+  "Where is The Grounds? In Dubai Silicon Oasis, minutes from Academic City, GEMS Wellington Academy and Dubai Outlet Mall, about 20 minutes from DXB.",
   "/location",
 );
 
