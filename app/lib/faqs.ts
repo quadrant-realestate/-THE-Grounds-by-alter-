@@ -7,7 +7,7 @@ export const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "What is The Grounds?",
-    a: "The Grounds is Dubai's first vitality community, developed by Dubai Holding. It is a 4 million sqm master-planned community in Dubai Silicon Oasis, with a first phase of 1,081 townhouses and villas designed around private gardens, parks, walking trails and wellness.",
+    a: "The Grounds is Dubai's first vitality community, developed by Aldar with Dubai Holding. It is a 4 million sqm master-planned community in Dubai Silicon Oasis, with a first phase of 1,081 townhouses and villas designed around private gardens, parks, walking trails and wellness.",
   },
   {
     q: "What home types are available at The Grounds?",

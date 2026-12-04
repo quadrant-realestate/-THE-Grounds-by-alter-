@@ -8,15 +8,15 @@ import RelatedPages from "../components/RelatedPages";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
-  "Developer: Dubai Holding and The Grounds",
-  "The Grounds is developed by Dubai Holding. Read the project brief, the vision and what the community in Dubai Silicon Oasis is designed around.",
+  "Developer: Aldar with Dubai Holding | The Grounds",
+  "The Grounds is developed by Aldar with Dubai Holding. Read the project brief, the vision and what the community in Dubai Silicon Oasis is designed around.",
   "/developer",
 );
 
 const FAQS = [
   {
     q: "Who is the developer of The Grounds?",
-    a: "The Grounds is developed by Dubai Holding.",
+    a: "The Grounds is developed by Aldar with Dubai Holding.",
   },
   {
     q: "What is a vitality community?",
@@ -34,7 +34,7 @@ export default function Page() {
       <PageHero
         img="developer-hero"
         eyebrow="The developer"
-        title={<>Developed by <span className="text-gold-soft">Dubai Holding</span></>}
+        title={<>Developed by <span className="text-gold-soft">Aldar with Dubai Holding</span></>}
         subtitle="Dubai's first vitality community, planned as a single green master plan."
       />
       <BriefSection />

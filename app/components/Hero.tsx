@@ -49,8 +49,8 @@ export default function Hero() {
           </div>
 
           <p className="rise mt-6 max-w-lg text-lg leading-relaxed text-white [animation-delay:320ms]">
-            A new gated community of 3 &amp; 4 bedroom homes with private gardens, parks and
-            walking trails in Dubai Silicon Oasis, around 20 minutes from DXB.
+            A new gated community by Aldar with Dubai Holding: 3 &amp; 4 bedroom homes with private
+            gardens, parks and walking trails in Dubai Silicon Oasis, around 20 minutes from DXB.
           </p>
 
           <p className="rise mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-white/90 [animation-delay:400ms]">
