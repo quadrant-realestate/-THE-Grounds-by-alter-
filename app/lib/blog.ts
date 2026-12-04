@@ -239,6 +239,109 @@ export const POSTS: Post[] = [
       },
     ],
   },
+  {
+    slug: "the-grounds-payment-plan-explained",
+    title: "The Grounds payment plan: 60/40 with 5% down",
+    metaDescription:
+      "How the 60/40 payment plan with a 5% down payment works at The Grounds in Dubai Silicon Oasis, with a worked example on the AED 2.65M townhouse.",
+    excerpt:
+      "A 60/40 plan with a 5% down payment, explained with a worked example on the starting townhouse price.",
+    img: "prices-hero",
+    date: "2026-12-04",
+    readMins: 3,
+    tag: "Buying guide",
+    answer:
+      "The Grounds offers a 60/40 payment plan with a 5% initial down payment. On the AED 2.65M starting price for a 3-bedroom townhouse, 5% is AED 132,500. Handover is expected in Q2 2030, and our advisor shares the full schedule on request.",
+    faqs: [
+      { q: "What is the payment plan at The Grounds?", a: "The payment plan is 60/40 with a 5% initial down payment. Register your interest and our advisor will send the full schedule." },
+      { q: "How much is the down payment on a townhouse?", a: "The down payment is 5%. On the AED 2.65M starting price of a 3-bedroom townhouse, that is AED 132,500." },
+      { q: "When is handover?", a: "Handover is expected in Q2 2030." },
+    ],
+    related: [
+      { href: "/prices", label: "Prices and unit mix" },
+      { href: "/townhouses-dubai-silicon-oasis", label: "Townhouses at The Grounds" },
+      { href: "/register", label: "Register for the price list" },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "The Grounds is an off-plan community, so you pay in stages instead of all at once. The plan is a 60/40 split with a 5% initial down payment.",
+      },
+      { type: "h2", text: "The key numbers" },
+      {
+        type: "ul",
+        items: [
+          "Payment plan: 60/40",
+          "Initial down payment: 5%",
+          "Handover: expected Q2 2030",
+          "3-bedroom townhouses from AED 2.65M, 4-bedroom townhouses from AED 3.40M",
+          "4-bedroom twin villas from AED 4.5M",
+        ],
+      },
+      { type: "h2", text: "A worked example" },
+      {
+        type: "p",
+        text: "On the AED 2.65M starting price of a 3-bedroom townhouse, a 5% down payment is AED 132,500. On a 4-bedroom townhouse from AED 3.40M, it is AED 170,000. These are simple percentages of the starting prices. The exact price of a home depends on the unit you choose.",
+      },
+      { type: "h2", text: "Get the full schedule" },
+      {
+        type: "p",
+        text: "Register your interest and our advisor will send the full payment schedule, the price list and the floor plans for the homes you are considering.",
+      },
+    ],
+  },
+  {
+    slug: "how-much-does-a-townhouse-cost-at-the-grounds",
+    title: "How much does a townhouse at The Grounds cost?",
+    metaDescription:
+      "3-bedroom townhouses at The Grounds start from AED 2.65M and 4-bedroom from AED 3.40M, with sizes, payment plan and handover date.",
+    excerpt:
+      "Starting prices and average sizes for the 3 and 4-bedroom townhouses, plus how they compare with the villas.",
+    img: "townhouse",
+    date: "2026-12-04",
+    readMins: 3,
+    tag: "Prices",
+    answer:
+      "3-bedroom townhouses at The Grounds start from AED 2.65M (average 2,121 sq. ft.) and 4-bedroom townhouses from AED 3.40M (average 2,642 sq. ft.). The payment plan is 60/40 with a 5% down payment, and handover is expected in Q2 2030.",
+    faqs: [
+      { q: "What is the starting price of a townhouse at The Grounds?", a: "3-bedroom townhouses start from AED 2.65M and 4-bedroom townhouses from AED 3.40M." },
+      { q: "How big are the townhouses?", a: "The average built-up area is 2,121 sq. ft. for the 3-bedroom and 2,642 sq. ft. for the 4-bedroom." },
+      { q: "How much are the villas?", a: "4-bedroom twin villas start from AED 4.5M. Standalone villas average AED 4.2M for the 3-bedroom and AED 5.0M for the 4-bedroom." },
+    ],
+    related: [
+      { href: "/prices", label: "Prices and unit mix" },
+      { href: "/off-plan-townhouses-dubai", label: "Off-plan townhouses in Dubai" },
+      { href: "/homes", label: "The homes" },
+    ],
+    body: [
+      {
+        type: "p",
+        text: "The Grounds, in Dubai Silicon Oasis, is a gated community of 1,081 townhouses and villas in its first phase. Townhouses are the entry point.",
+      },
+      { type: "h2", text: "Townhouse prices and sizes" },
+      {
+        type: "ul",
+        items: [
+          "3-bedroom townhouse: from AED 2.65M, average 2,121 sq. ft.",
+          "4-bedroom townhouse: from AED 3.40M, average 2,642 sq. ft.",
+        ],
+      },
+      { type: "h2", text: "How the villas compare" },
+      {
+        type: "ul",
+        items: [
+          "4-bedroom twin villa: from AED 4.5M",
+          "3-bedroom standalone villa: average AED 4.2M",
+          "4-bedroom standalone villa: average AED 5.0M",
+        ],
+      },
+      { type: "h2", text: "Payment plan and handover" },
+      {
+        type: "p",
+        text: "The plan is 60/40 with a 5% down payment, and handover is expected in Q2 2030. Every home comes with a private garden. Register your interest to receive the full price list and floor plans.",
+      },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
