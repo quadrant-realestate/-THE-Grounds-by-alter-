@@ -2,11 +2,7 @@ import Image from "next/image";
 import { SITE } from "../lib/site";
 import RegisterForm from "./RegisterForm";
 
-const stats: [string, string][] = [
-  ["Starting from", "AED 2.65M"],
-  ["Launch", "First week of December"],
-  ["Homes", "3 & 4 bedroom"],
-];
+const chips = ["60/40 payment plan", "5% down payment", "Handover Q2 2030"];
 
 export default function Hero() {
   return (
@@ -23,7 +19,7 @@ export default function Hero() {
         sizes="100vw"
         className="kenburns object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-r from-green/90 via-green/60 to-green/25" />
+      <div className="absolute inset-0 bg-gradient-to-r from-green/95 via-green/75 to-green/30" />
 
       <div className="relative mx-auto grid w-full max-w-6xl gap-10 px-5 pb-16 pt-28 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-14 lg:pt-32">
         {/* Left — headline + stats */}
@@ -31,30 +27,35 @@ export default function Hero() {
           <p className="eyebrow rise text-[11px] text-gold-soft sm:text-xs">
             New Launch · {SITE.location}
           </p>
-          <h1 className="rise mt-4 max-w-xl font-display text-[2.6rem] font-semibold leading-[1.03] text-cream [animation-delay:120ms] sm:text-6xl">
+          <h1 className="rise mt-4 max-w-xl font-display text-[2.6rem] font-semibold leading-[1.03] text-white [animation-delay:120ms] sm:text-6xl">
             Townhouses &amp; villas <span className="text-gold-soft">surrounded by green</span>
           </h1>
-          <p className="rise mt-5 max-w-lg text-lg font-light leading-relaxed text-green-soft [animation-delay:220ms]">
-            A new gated community by Dubai Holding.
-            Private gardens, parks and walking trails in Dubai Silicon Oasis —
-            around 20 minutes from DXB.
+
+          <div className="rise mt-7 inline-block max-w-full rounded-2xl border border-gold/60 bg-green/70 px-6 py-5 shadow-xl backdrop-blur-sm [animation-delay:220ms]">
+            <p className="eyebrow text-[11px] text-gold-soft sm:text-xs">Townhouses starting from</p>
+            <p className="mt-1 font-display text-5xl font-semibold leading-none text-white sm:text-7xl">
+              AED <span className="text-gold-soft">2.65M</span>
+            </p>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {chips.map((c) => (
+                <li
+                  key={c}
+                  className="rounded-full bg-gold px-3 py-1 text-xs font-semibold text-ink sm:text-sm"
+                >
+                  {c}
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          <p className="rise mt-6 max-w-lg text-lg leading-relaxed text-white [animation-delay:320ms]">
+            A new gated community of 3 &amp; 4 bedroom homes with private gardens, parks and
+            walking trails in Dubai Silicon Oasis, around 20 minutes from DXB.
           </p>
 
-          <dl className="rise mt-9 grid max-w-lg grid-cols-3 gap-px overflow-hidden rounded-2xl border border-cream/20 bg-cream/10 text-center [animation-delay:320ms]">
-            {stats.map(([k, v]) => (
-              <div
-                key={k}
-                className="bg-green/30 px-2 py-3.5 backdrop-blur-sm sm:px-3 sm:py-4"
-              >
-                <dt className="eyebrow text-[9px] text-gold-soft">{k}</dt>
-                <dd className="mt-1.5 font-display text-sm leading-tight text-cream sm:text-lg">
-                  {v}
-                </dd>
-              </div>
-            ))}
-          </dl>
-
-          <p className="rise mt-6 flex flex-wrap items-center gap-x-5 gap-y-1 text-xs text-green-soft/90 [animation-delay:400ms]">
+          <p className="rise mt-5 flex flex-wrap items-center gap-x-5 gap-y-1 text-sm text-white/90 [animation-delay:400ms]">
+            <span>Launching first week of December</span>
+            <span aria-hidden>·</span>
             <span>1,081 homes in phase 1</span>
             <span aria-hidden>·</span>
             <span>Blue Line Metro nearby</span>
