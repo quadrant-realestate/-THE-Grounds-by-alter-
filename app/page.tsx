@@ -7,7 +7,9 @@ import StatementBand from "./components/StatementBand";
 import HomeFeature from "./components/HomeFeature";
 import HomeGallery from "./components/HomeGallery";
 import { Eyebrow } from "./components/ui";
+import RelatedPages from "./components/RelatedPages";
 import { POSTS } from "./lib/blog";
+import { residenceLd } from "./lib/seo";
 import { BLOGS_LIVE } from "./lib/site";
 
 const explore = [
@@ -22,6 +24,7 @@ const explore = [
 export default function Home() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(residenceLd) }} />
       <Hero />
       <TrustStrip />
       <HomeOverviewSection />
@@ -42,7 +45,7 @@ export default function Home() {
                 <div className="relative h-52 w-full overflow-hidden bg-cream-2 sm:h-56">
                   <Image
                     src={`/img/${e.img}.jpg`}
-                    alt={e.t}
+                    alt={`${e.t}: ${e.d}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
@@ -103,6 +106,7 @@ export default function Home() {
       <StatementBand />
       <HomeFeature />
       <HomeGallery />
+      <RelatedPages />
     </>
   );
 }

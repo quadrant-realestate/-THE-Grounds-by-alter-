@@ -45,6 +45,8 @@ export default function SiteFooter() {
           <Link href="/off-plan-villas-dubai" className="hover:text-cream">Off-plan villas in Dubai</Link>
           <Link href="/off-plan-townhouses-dubai" className="hover:text-cream">Off-plan townhouses in Dubai</Link>
           <Link href="/dubai-silicon-oasis" className="hover:text-cream">Dubai Silicon Oasis area guide</Link>
+          <Link href="/new-townhouse-launches-dubai-2026" className="hover:text-cream">New townhouse launch</Link>
+          <Link href="/dubai-metro-blue-line-silicon-oasis" className="hover:text-cream">Blue Line Metro</Link>
           {BLOGS_LIVE && <Link href="/blog" className="hover:text-cream">Blogs</Link>}
           <Link href="/why" className="hover:text-cream">Why buy</Link>
           <Link href="/amenities" className="hover:text-cream">Amenities</Link>
@@ -61,7 +63,10 @@ export default function SiteFooter() {
             developer. This is not the official developer website.
           </p>
           <p className="mt-4 text-xs text-green-soft/70">
-            © {YEAR} The Grounds. All rights reserved.
+            © {YEAR} The Grounds. All rights reserved.{" "}
+            <Link href="/privacy" className="underline hover:text-cream">Privacy</Link>
+            {" · "}
+            <Link href="/terms" className="underline hover:text-cream">Terms</Link>
           </p>
         </div>
       </div>

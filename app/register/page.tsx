@@ -5,7 +5,7 @@ import RegisterNextSteps from "../components/RegisterNextSteps";
 
 export const metadata: Metadata = pageMeta(
   "Register Your Interest: Priority Access",
-  "Register your interest in The Grounds and get the brochure, price list, floor plans and payment plan ahead of the public launch in the first week of December.",
+  "Register your interest in The Grounds and get the brochure, price list, floor plans and payment plan. Townhouses and villas from AED 2.65M.",
   "/register",
 );
 

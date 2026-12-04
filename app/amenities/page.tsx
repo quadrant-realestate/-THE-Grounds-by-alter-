@@ -6,6 +6,7 @@ import AmenitiesDetailSection from "../components/AmenitiesDetailSection";
 import LifestyleSection from "../components/LifestyleSection";
 import CommunityFactsSection from "../components/CommunityFactsSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 
 export const metadata: Metadata = pageMeta(
   "Amenities: Pools, Parks, Trails & Wellness",
@@ -26,6 +27,7 @@ export default function Page() {
       <CommunityFactsSection />
       <AmenitiesDetailSection />
       <LifestyleSection />
+      <RelatedPages current="/amenities" />
       <RegisterCta />
     </>
   );

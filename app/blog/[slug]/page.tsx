@@ -27,6 +27,14 @@ export async function generateMetadata({
       description: post.metaDescription,
       publishedTime: post.date,
       images: [{ url: `/img/${post.img}.jpg` }],
+      url: `/blog/${post.slug}`,
+      siteName: SITE.name,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: post.title,
+      description: post.metaDescription,
+      images: [`/img/${post.img}.jpg`],
     },
   };
 }

@@ -4,11 +4,12 @@ import PageHero from "../components/PageHero";
 import FaqSection from "../components/FaqSection";
 import ContactSection from "../components/ContactSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 import { FAQS } from "../lib/faqs";
 
 export const metadata: Metadata = pageMeta(
   "FAQ: Payment Plan, Homes, Location & Visa",
-  "Answers to common questions about The Grounds, Dubai Silicon Oasis: location, home types, pricing, launch date, payment plan, handover (Q2 2030), mortgages and Golden Visa.",
+  "Answers about The Grounds, Dubai Silicon Oasis: location, home types, pricing, payment plan, handover (Q2 2030), mortgages and the Golden Visa.",
   "/faq",
 );
 
@@ -37,6 +38,7 @@ export default function Page() {
       />
       <FaqSection />
       <ContactSection />
+      <RelatedPages current="/faq" />
       <RegisterCta />
     </>
   );

@@ -10,7 +10,7 @@ import { BLOGS_LIVE, SITE, SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = pageMeta(
   "Blog: Guides to Living and Buying Here",
-  "Guides to Dubai Silicon Oasis, townhouses and villas, buying off-plan in Dubai and life at The Grounds.",
+  "Guides to Dubai Silicon Oasis, townhouses and villas, buying off-plan in Dubai and life at The Grounds, with answers to common buyer questions.",
   "/blog",
 );
 

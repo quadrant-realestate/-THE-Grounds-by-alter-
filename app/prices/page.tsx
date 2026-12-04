@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import { pageMeta } from "../lib/seo";
+import { pageMeta, residenceLd } from "../lib/seo";
 import PageHero from "../components/PageHero";
 import HomesSection from "../components/HomesSection";
 import PriceBreakdownSection from "../components/PriceBreakdownSection";
 import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
@@ -31,6 +32,7 @@ const FAQS = [
 export default function Page() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(residenceLd) }} />
       <PageHero
         img="prices-hero"
         eyebrow="Prices"
@@ -41,6 +43,7 @@ export default function Page() {
       <PriceBreakdownSection />
       <BuyingStepsSection />
       <PageFaq path="/prices" name="Prices" faqs={FAQS} />
+      <RelatedPages current="/prices" />
       <RegisterCta />
     </>
   );

@@ -2,7 +2,10 @@ import type { MetadataRoute } from "next";
 import { BLOGS_LIVE, SITE_URL } from "./lib/site";
 import { POSTS } from "./lib/blog";
 
-const routes = ["", "/master-plan", "/prices", "/developer", "/why", "/homes", "/amenities", "/location", "/faq", "/register",
+// Bump when site content changes; blog posts use their own dates.
+const LAST_UPDATED = "2026-12-04";
+
+const routes = ["", "/master-plan", "/prices", "/developer", "/why", "/homes", "/amenities", "/location", "/faq", "/register", "/privacy", "/terms",
   ...(BLOGS_LIVE ? ["/blog", ...POSTS.map((p) => `/blog/${p.slug}`)] : []),
   "/villas-dubai-silicon-oasis",
   "/townhouses-dubai-silicon-oasis",
@@ -15,10 +18,11 @@ const routes = ["", "/master-plan", "/prices", "/developer", "/why", "/homes", "
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
   return routes.map((path) => ({
     url: `${SITE_URL}${path}`,
-    lastModified,
+    lastModified: new Date(
+      POSTS.find((p) => `/blog/${p.slug}` === path)?.date ?? LAST_UPDATED,
+    ),
     changeFrequency: path.startsWith("/blog/") ? "monthly" : "weekly",
     priority: path === "" ? 1 : 0.8,
   }));

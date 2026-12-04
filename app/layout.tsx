@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { Cormorant_Garamond } from "next/font/google";
 import "./globals.css";
-import { SITE, SITE_URL } from "./lib/site";
+import { PHONE, SITE, SITE_DESCRIPTION, SITE_URL } from "./lib/site";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/SiteFooter";
 import Analytics from "./components/Analytics";
@@ -17,9 +17,7 @@ const display = Cormorant_Garamond({
   display: "swap",
 });
 
-const description =
-  "Townhouses and villas at The Grounds, Dubai Silicon Oasis, from AED 2.65M. " +
-  "60/40 payment plan, 5% down, handover Q2 2030. Register your interest for the price list.";
+const description = SITE_DESCRIPTION;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -69,31 +67,13 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   // Structured data helps Google understand the project (rich results / SEO).
-  const jsonLd = {
+  const orgLd = {
     "@context": "https://schema.org",
-    "@type": "Residence",
+    "@type": "Organization",
     name: SITE.name,
-    description,
     url: SITE_URL,
-    slogan: SITE.tagline,
-    containedInPlace: {
-      "@type": "Place",
-      name: "Dubai Silicon Oasis",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Dubai Silicon Oasis",
-        addressRegion: "Dubai",
-        addressCountry: "AE",
-      },
-    },
-    additionalProperty: [
-      { "@type": "PropertyValue", name: "Total homes", value: "1,081 (first phase)" },
-      {
-        "@type": "PropertyValue",
-        name: "Home types",
-        value: "3 & 4 bedroom townhouses, 4 bedroom twin villas, 3 & 4 bedroom standalone villas",
-      },
-    ],
+    telephone: PHONE.tel,
+    areaServed: "AE",
   };
 
   const websiteLd = {
@@ -116,7 +96,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </Script>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }}
         />
         <script
           type="application/ld+json"

@@ -19,7 +19,7 @@ export const LANDINGS: Landing[] = [
     hero: "villa",
     metaTitle: "Villas in Dubai Silicon Oasis",
     metaDescription:
-      "Twin villas and standalone villas in Dubai Silicon Oasis at The Grounds: 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. Handover Q2 2030.",
+      "Twin villas and standalone villas in Dubai Silicon Oasis at The Grounds: 4-bed twin and 3 & 4-bed standalone villas, private gardens. Handover Q2 2030.",
     eyebrow: "Villas",
     h1: "Villas in Dubai Silicon Oasis",
     subtitle: "4-bedroom twin villas and 3 & 4-bedroom standalone villas, each with a private garden.",
@@ -62,7 +62,7 @@ export const LANDINGS: Landing[] = [
     hero: "townhouse",
     metaTitle: "Townhouses in Dubai Silicon Oasis",
     metaDescription:
-      "3 & 4-bedroom townhouses in Dubai Silicon Oasis at The Grounds, a gated community with private gardens, parks and trails. Handover Q2 2030. Register for priority access.",
+      "3 & 4-bedroom townhouses in Dubai Silicon Oasis at The Grounds: a gated community with private gardens, parks and trails. Handover Q2 2030.",
     eyebrow: "Townhouses",
     h1: "Townhouses in Dubai Silicon Oasis",
     subtitle: "3 & 4-bedroom townhouses with private gardens, on green, walkable streets.",
@@ -105,7 +105,7 @@ export const LANDINGS: Landing[] = [
     hero: "location-hero",
     metaTitle: "Off-Plan Homes near Dubai Academic City",
     metaDescription:
-      "Off-plan townhouses and villas near Dubai International Academic City. The Grounds in Dubai Silicon Oasis: 1,081 homes in phase 1, handover Q2 2030, about 20 minutes from DXB.",
+      "Off-plan townhouses and villas near Dubai International Academic City: 1,081 homes in phase 1 at The Grounds, handover Q2 2030, about 20 minutes from DXB.",
     eyebrow: "Off-plan",
     h1: "Off-plan homes near Dubai International Academic City",
     subtitle: "Townhouses and villas in Dubai Silicon Oasis, about 5 minutes from Academic City.",
@@ -147,7 +147,7 @@ export const LANDINGS: Landing[] = [
     hero: "villa-pool",
     metaTitle: "Off-Plan Villas in Dubai",
     metaDescription:
-      "Off-plan villas in Dubai at The Grounds, Dubai Silicon Oasis: 4-bedroom twin villas and 3 & 4-bedroom standalone villas with private gardens. 1,081 homes in phase 1, handover Q2 2030.",
+      "Off-plan villas in Dubai at The Grounds, Dubai Silicon Oasis: 4-bed twin and 3 & 4-bed standalone villas with private gardens. Handover Q2 2030.",
     eyebrow: "Off-plan villas",
     h1: "Off-plan villas in Dubai",
     subtitle: "Twin and standalone villas with private gardens, in a gated community in Dubai Silicon Oasis.",
@@ -189,7 +189,7 @@ export const LANDINGS: Landing[] = [
     hero: "prices-hero",
     metaTitle: "Off-Plan Townhouses in Dubai",
     metaDescription:
-      "Off-plan townhouses in Dubai at The Grounds, Dubai Silicon Oasis: 3 & 4-bedroom townhouses with private gardens in a gated community with 1,081 homes in its first phase. Handover Q2 2030.",
+      "Off-plan townhouses in Dubai at The Grounds, Dubai Silicon Oasis: 3 & 4-bedroom townhouses with private gardens in a gated community. Handover Q2 2030.",
     eyebrow: "Off-plan townhouses",
     h1: "Off-plan townhouses in Dubai",
     subtitle: "3 & 4-bedroom townhouses with private gardens, in a gated community in Dubai Silicon Oasis.",
@@ -231,7 +231,7 @@ export const LANDINGS: Landing[] = [
     hero: "skyline",
     metaTitle: "Dubai Silicon Oasis: Area Guide for Homebuyers",
     metaDescription:
-      "A guide to Dubai Silicon Oasis for homebuyers: schools, healthcare, retail, airport and the planned Blue Line Metro, and how The Grounds fits in. Handover Q2 2030.",
+      "A guide to Dubai Silicon Oasis for homebuyers: schools, healthcare, retail, airport and the planned Blue Line Metro, and how The Grounds fits in.",
     eyebrow: "Area guide",
     h1: "Dubai Silicon Oasis: an area guide for homebuyers",
     subtitle: "Schools, healthcare, retail and the road and metro links around The Grounds.",
@@ -273,7 +273,7 @@ export const LANDINGS: Landing[] = [
     hero: "townhouse",
     metaTitle: "New Townhouse Launch in Dubai 2026",
     metaDescription:
-      "New townhouse launch in Dubai: 3 & 4-bedroom townhouses at The Grounds, Dubai Silicon Oasis, from AED 2.65M on a 60/40 plan with 5% down. Launch expected first week of December.",
+      "New townhouse launch in Dubai: 3 & 4-bedroom townhouses at The Grounds, Dubai Silicon Oasis, from AED 2.65M on a 60/40 plan with 5% down.",
     eyebrow: "New launch",
     h1: "New townhouse launch in Dubai, 2026",
     subtitle: "946 townhouses in phase one, from AED 2.65M, with a 5% booking payment and handover in Q2 2030.",
