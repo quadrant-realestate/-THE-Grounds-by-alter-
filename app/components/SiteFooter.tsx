@@ -63,7 +63,10 @@ export default function SiteFooter() {
             developer. This is not the official developer website.
           </p>
           <p className="mt-4 text-xs text-green-soft/70">
-            © {YEAR} The Grounds. All rights reserved.
+            © {YEAR} The Grounds. All rights reserved.{" "}
+            <Link href="/privacy" className="underline hover:text-cream">Privacy</Link>
+            {" · "}
+            <Link href="/terms" className="underline hover:text-cream">Terms</Link>
           </p>
         </div>
       </div>

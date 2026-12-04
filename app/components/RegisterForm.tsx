@@ -74,7 +74,8 @@ export default function RegisterForm({
       <label className="flex items-start gap-2.5 py-1 text-xs leading-relaxed text-ink-soft">
         <input type="checkbox" name="consent" required className="mt-0.5 accent-gold" />
         <span>
-          I agree to be contacted about this project by phone and email.
+          I agree to be contacted about this project by phone and email, as set out in the{" "}
+          <a href="/privacy" className="underline">privacy policy</a>.
         </span>
       </label>
       <button
