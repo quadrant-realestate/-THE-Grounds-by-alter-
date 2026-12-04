@@ -7,6 +7,7 @@ import StatementBand from "./components/StatementBand";
 import HomeFeature from "./components/HomeFeature";
 import HomeGallery from "./components/HomeGallery";
 import { Eyebrow } from "./components/ui";
+import RelatedPages from "./components/RelatedPages";
 import { POSTS } from "./lib/blog";
 import { residenceLd } from "./lib/seo";
 import { BLOGS_LIVE } from "./lib/site";
@@ -105,6 +106,7 @@ export default function Home() {
       <StatementBand />
       <HomeFeature />
       <HomeGallery />
+      <RelatedPages />
     </>
   );
 }

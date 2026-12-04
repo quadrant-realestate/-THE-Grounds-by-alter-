@@ -5,6 +5,7 @@ import HomesSection from "../components/HomesSection";
 import PriceBreakdownSection from "../components/PriceBreakdownSection";
 import BuyingStepsSection from "../components/BuyingStepsSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
@@ -42,6 +43,7 @@ export default function Page() {
       <PriceBreakdownSection />
       <BuyingStepsSection />
       <PageFaq path="/prices" name="Prices" faqs={FAQS} />
+      <RelatedPages current="/prices" />
       <RegisterCta />
     </>
   );

@@ -4,6 +4,7 @@ import PageHero from "../components/PageHero";
 import BriefSection from "../components/BriefSection";
 import WhyVisionSection from "../components/WhyVisionSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
@@ -39,6 +40,7 @@ export default function Page() {
       <BriefSection />
       <WhyVisionSection />
       <PageFaq path="/developer" name="Developer" faqs={FAQS} />
+      <RelatedPages />
       <RegisterCta />
     </>
   );

@@ -6,6 +6,7 @@ import UnitMixSection from "../components/UnitMixSection";
 import AmenitiesSection from "../components/AmenitiesSection";
 import AmenitiesDetailSection from "../components/AmenitiesDetailSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 import PageFaq from "../components/PageFaq";
 
 export const metadata: Metadata = pageMeta(
@@ -43,6 +44,7 @@ export default function Page() {
       <AmenitiesSection />
       <AmenitiesDetailSection />
       <PageFaq path="/master-plan" name="Master plan" faqs={FAQS} />
+      <RelatedPages current="/master-plan" />
       <RegisterCta />
     </>
   );

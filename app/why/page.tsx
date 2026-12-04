@@ -6,6 +6,7 @@ import WhyVisionSection from "../components/WhyVisionSection";
 import BuyerPersonasSection from "../components/BuyerPersonasSection";
 import WhyInvestSection from "../components/WhyInvestSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 
 export const metadata: Metadata = pageMeta(
   "Why Buy: Green Living in Dubai Silicon Oasis",
@@ -26,6 +27,7 @@ export default function Page() {
       <WhyVisionSection />
       <BuyerPersonasSection />
       <WhyInvestSection />
+      <RelatedPages current="/why" />
       <RegisterCta />
     </>
   );

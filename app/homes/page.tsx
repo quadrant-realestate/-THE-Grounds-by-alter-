@@ -5,6 +5,7 @@ import HomeFeaturesSection from "../components/HomeFeaturesSection";
 import BriefSection from "../components/BriefSection";
 import HomeTypesGuideSection from "../components/HomeTypesGuideSection";
 import { RegisterCta } from "../components/ui";
+import RelatedPages from "../components/RelatedPages";
 
 export const metadata: Metadata = pageMeta(
   "Townhouses & Villas in Dubai Silicon Oasis",
@@ -24,6 +25,7 @@ export default function Page() {
       <BriefSection />
       <HomeTypesGuideSection />
       <HomeFeaturesSection />
+      <RelatedPages current="/homes" />
       <RegisterCta />
     </>
   );
